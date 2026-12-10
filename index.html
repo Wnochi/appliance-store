@@ -4,9 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#702c3c" />
-    <meta name="description" content="SZKC Appliance Shop. A thoughtfully connected appliance store and branch management demo." />
+    <meta name="description" content="SZKC Appliance Shop. A thoughtfully connected appliance store and branch management workspace." />
     <title>SZKC — Appliance Shop</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      .boot-shell{max-width:1080px;margin:55px auto;padding:0 24px;font-family:system-ui,sans-serif;color:#702c3c}.boot-brand{font-weight:800;font-size:26px;letter-spacing:-1px;margin-bottom:40px}.boot-line,.boot-card{background:#ebe6de;border-radius:9px;animation:boot-pulse 1.5s ease-in-out infinite}.boot-line{height:14px;width:36%;margin:18px 0}.boot-line.boot-title{height:34px;width:65%}.boot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}.boot-card{height:210px}.boot-label{font-size:14px;color:#57525d;margin-top:25px}@keyframes boot-pulse{50%{opacity:.5}}@media(max-width:600px){.boot-shell{margin-top:30px}.boot-grid{grid-template-columns:1fr 1fr;gap:12px}.boot-card{height:180px}.boot-grid>.boot-card:last-child{display:none}}@media(prefers-reduced-motion:reduce){.boot-line,.boot-card{animation:none}}
+    </style>
   </head>
-  <body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body>
+  <body style="margin:0;background:#f7f4ee"><div id="root"><div class="boot-shell" role="status" aria-label="Loading SZKC"><div class="boot-brand">SZKC.</div><div aria-hidden="true"><div class="boot-line"></div><div class="boot-line boot-title"></div><div class="boot-grid"><div class="boot-card"></div><div class="boot-card"></div><div class="boot-card"></div></div></div><p class="boot-label">Opening your local workspace…</p></div></div><noscript>Please enable JavaScript to use the local SZKC demo.</noscript><script type="module" src="/src/app/main.tsx"></script></body>
 </html>

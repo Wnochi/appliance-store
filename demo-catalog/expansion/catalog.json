@@ -1,0 +1,3876 @@
+{
+  "importId": "BRAND-CATALOG-100-V1",
+  "retrievedOn": "2026-11-25",
+  "notes": "80 additions have no stock movements. New costs, reorder points, warranty months and supplier lead days are unconfirmed (0); contacts are blank. Brand-named records are catalog groupings, not verified trade relationships. Existing product fields are preserved except supplierId. Retail prices are rounded retailer references, not quotations. Original opening balances are deliberately excluded.",
+  "originalProducts": [
+    {
+      "id": "DEMO-SZ-AC-001",
+      "name": "LG 1 HP Dual Inverter Split-Type Air Conditioner",
+      "model": "HSN/U09ISA",
+      "brand": "LG",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "1 HP",
+      "price": 22000,
+      "cost": 16720,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG HSN/U09ISA. 1 HP split type.",
+      "photo": {
+        "src": "/products/catalog/ac-1.jpg",
+        "alt": "LG HSN/U09ISA Split type",
+        "source": "https://www.smappliance.com/products/hsn-u09isa-lg-1hp-inv-split-ac",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/hsn-u09isa-lg-1hp-inv-split-ac",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1 HP",
+        "type": "Split type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-002",
+      "name": "Panasonic 1.5 HP Inverter Window Air Conditioner",
+      "model": "CW-U1221VPH",
+      "brand": "Panasonic",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "1.5 HP",
+      "price": 36770,
+      "cost": 27950,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic CW-U1221VPH. 1.5 HP window type.",
+      "photo": {
+        "src": "/products/catalog/ac-2.jpg",
+        "alt": "Panasonic CW-U1221VPH Window type",
+        "source": "https://www.smappliance.com/products/cw-u1221vph-panasonic-1-5hp-inv-wnd-std-ac",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/cw-u1221vph-panasonic-1-5hp-inv-wnd-std-ac",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1.5 HP",
+        "type": "Window type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-003",
+      "name": "TCL 2 HP Inverter Window Air Conditioner",
+      "model": "TAC-18CWI/UJE2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "2 HP",
+      "price": 34000,
+      "cost": 25840,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TAC-18CWI/UJE2. 2 HP window type.",
+      "photo": {
+        "src": "/products/catalog/ac-3.jpg",
+        "alt": "TCL TAC-18CWI/UJE2 Window type",
+        "source": "https://www.smappliance.com/products/tac-18cwi-uje2-tcl-2hp-iot-wndw-inv-ac-full-dc",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/tac-18cwi-uje2-tcl-2hp-iot-wndw-inv-ac-full-dc",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2 HP",
+        "type": "Window type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-004",
+      "name": "TCL 2.5 HP AI Inverter Split-Type Air Conditioner",
+      "model": "TAC-25CSD/KEI2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "2.5 HP",
+      "price": 37000,
+      "cost": 28120,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TAC-25CSD/KEI2. 2.5 HP split type.",
+      "photo": {
+        "src": "/products/catalog/ac-4.jpg",
+        "alt": "TCL TAC-25CSD/KEI2 Split type",
+        "source": "https://www.smappliance.com/products/tac-25csd-kei2-tcl-2-5hp-ai-split-inv-ac-full-dc",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/tac-25csd-kei2-tcl-2-5hp-ai-split-inv-ac-full-dc",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2.5 HP",
+        "type": "Split type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-001",
+      "name": "LG 9.3 cu. ft. Top-Mount Inverter Refrigerator",
+      "model": "RVT-B093MC",
+      "brand": "LG",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "9.3 cu. ft.",
+      "price": 21750,
+      "cost": 16530,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG RVT-B093MC. 9.3 cu. ft. top freezer.",
+      "photo": {
+        "src": "/products/catalog/ref-1.jpg",
+        "alt": "LG RVT-B093MC Top freezer",
+        "source": "https://www.smappliance.com/products/rvt-b093mc-9-3cuft-lg-tmnf-inv-ref",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rvt-b093mc-9-3cuft-lg-tmnf-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "9.3 cu. ft.",
+        "type": "Top freezer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-002",
+      "name": "Panasonic 18.3 cu. ft. French-Door Inverter Refrigerator",
+      "model": "NR-XZ590HGKP",
+      "brand": "Panasonic",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "18.3 cu. ft.",
+      "price": 58700,
+      "cost": 44610,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic NR-XZ590HGKP. 18.3 cu. ft. french door.",
+      "photo": {
+        "src": "/products/catalog/ref-2.jpg",
+        "alt": "Panasonic NR-XZ590HGKP French door",
+        "source": "https://www.smappliance.com/products/nr-xz590hgkp-18-3cuft-panasonic-french-door-inv-ref",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/nr-xz590hgkp-18-3cuft-panasonic-french-door-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "18.3 cu. ft.",
+        "type": "French door",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-003",
+      "name": "Samsung 22.8 cu. ft. Side-by-Side Inverter Refrigerator",
+      "model": "RS70F65QNWTC",
+      "brand": "Samsung",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "22.8 cu. ft.",
+      "price": 66350,
+      "cost": 50430,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung RS70F65QNWTC. 22.8 cu. ft. side by side.",
+      "photo": {
+        "src": "/products/catalog/ref-3.jpg",
+        "alt": "Samsung RS70F65QNWTC Side by side",
+        "source": "https://www.smappliance.com/products/rs70f65qnwtc-22-8cuft-samsung-sbs-inv-ref",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rs70f65qnwtc-22-8cuft-samsung-sbs-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "22.8 cu. ft.",
+        "type": "Side by side",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-004",
+      "name": "Samsung 24 cu. ft. Bespoke French-Door Refrigerator",
+      "model": "RF65DB90B022TC",
+      "brand": "Samsung",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "24 cu. ft.",
+      "price": 90000,
+      "cost": 68400,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung RF65DB90B022TC. 24 cu. ft. french door.",
+      "photo": {
+        "src": "/products/catalog/ref-4.jpg",
+        "alt": "Samsung RF65DB90B022TC French door",
+        "source": "https://www.smappliance.com/products/rf65db90b022tc-24cuft-samsung-bespoke-french-door",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rf65db90b022tc-24cuft-samsung-bespoke-french-door",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "24 cu. ft.",
+        "type": "French door",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-001",
+      "name": "LG 8 kg Front-Load AI Inverter Washing Machine",
+      "model": "FV1208S4W",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "8 kg",
+      "price": 25000,
+      "cost": 19000,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG FV1208S4W. 8 kg front load.",
+      "photo": {
+        "src": "/products/catalog/wm-1.jpg",
+        "alt": "LG FV1208S4W Front load",
+        "source": "https://www.smappliance.com/products/fv1208s4w-lg-8kg-frontload-inv-ai-washer",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/fv1208s4w-lg-8kg-frontload-inv-ai-washer",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "8 kg",
+        "type": "Front load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-002",
+      "name": "LG 8.5 kg Top-Load Smart Inverter Washing Machine",
+      "model": "T2185VBTB",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "8.5 kg",
+      "price": 14500,
+      "cost": 11020,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG T2185VBTB. 8.5 kg top load.",
+      "photo": {
+        "src": "/products/catalog/wm-2.jpg",
+        "alt": "LG T2185VBTB Top load",
+        "source": "https://www.smappliance.com/products/t2185vbtb-lg-8-5kg-topload-smart-inv-wm",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/t2185vbtb-lg-8-5kg-topload-smart-inv-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "8.5 kg",
+        "type": "Top load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-003",
+      "name": "TCL 12 kg Inverter Top-Load Washing Machine",
+      "model": "TWA120-P430DW",
+      "brand": "TCL",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "12 kg",
+      "price": 22000,
+      "cost": 16720,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TWA120-P430DW. 12 kg top load.",
+      "photo": {
+        "src": "/products/catalog/wm-3.jpg",
+        "alt": "TCL TWA120-P430DW Top load",
+        "source": "https://www.smappliance.com/products/twa120-p430dw-tcl-12kg-inv-topload-wm",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/twa120-p430dw-tcl-12kg-inv-topload-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "12 kg",
+        "type": "Top load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-004",
+      "name": "Panasonic 12/7 kg Inverter Washer Dryer",
+      "model": "NA-S24DW1BPH",
+      "brand": "Panasonic",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "12 kg wash / 7 kg dry",
+      "price": 51000,
+      "cost": 38760,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic NA-S24DW1BPH. 12 kg wash / 7 kg dry washer dryer.",
+      "photo": {
+        "src": "/products/catalog/wm-4.jpg",
+        "alt": "Panasonic NA-S24DW1BPH Washer dryer",
+        "source": "https://www.smappliance.com/products/na-s24dw1bph-panasonic-12-7kg-combi-inv-wm",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/na-s24dw1bph-panasonic-12-7kg-combi-inv-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "12 kg wash / 7 kg dry",
+        "type": "Washer dryer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-001",
+      "name": "Samsung 32-inch HD Smart TV",
+      "model": "LS32H5000FGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "32 inch",
+      "price": 10990,
+      "cost": 8350,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung LS32H5000FGXXP. 32 inch smart tv.",
+      "photo": {
+        "src": "/products/catalog/tv-1.jpg",
+        "alt": "Samsung LS32H5000FGXXP Smart TV",
+        "source": "https://www.smappliance.com/products/ls32h5000fgxxp-samsung-32-hd-smart-tv-60hz",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ls32h5000fgxxp-samsung-32-hd-smart-tv-60hz",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "32 inch",
+        "type": "Smart TV",
+        "display": "LED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-002",
+      "name": "Skyworth 43-inch QLED Google TV",
+      "model": "43QF72K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "43 inch",
+      "price": 16990,
+      "cost": 12910,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Skyworth 43QF72K. 43 inch google tv.",
+      "photo": {
+        "src": "/products/catalog/tv-2.jpg",
+        "alt": "Skyworth 43QF72K Google TV",
+        "source": "https://www.smappliance.com/products/led-43qf72k-skyworth-43-qled-google-tv",
+        "representative": false,
+        "author": "Skyworth / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/led-43qf72k-skyworth-43-qled-google-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "43 inch",
+        "type": "Google TV",
+        "display": "QLED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-003",
+      "name": "Skyworth 50-inch 4K QLED Google TV",
+      "model": "50Q72K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "50 inch",
+      "price": 26990,
+      "cost": 20510,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Skyworth 50Q72K. 50 inch google tv.",
+      "photo": {
+        "src": "/products/catalog/tv-3.jpg",
+        "alt": "Skyworth 50Q72K Google TV",
+        "source": "https://www.smappliance.com/products/led-50q72k-skyworth-50-4k-qled-google-tv",
+        "representative": false,
+        "author": "Skyworth / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/led-50q72k-skyworth-50-4k-qled-google-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "50 inch",
+        "type": "Google TV",
+        "display": "QLED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-004",
+      "name": "Samsung 55-inch Mini LED 4K Smart TV",
+      "model": "UA55M70HAGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "55 inch",
+      "price": 27990,
+      "cost": 21270,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung UA55M70HAGXXP. 55 inch smart tv.",
+      "photo": {
+        "src": "/products/catalog/tv-4.jpg",
+        "alt": "Samsung UA55M70HAGXXP Smart TV",
+        "source": "https://www.smappliance.com/products/ua55m70hagxxp-samsung-55-miniled-4k-smart-tv",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ua55m70hagxxp-samsung-55-miniled-4k-smart-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "55 inch",
+        "type": "Smart TV",
+        "display": "Mini LED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-001",
+      "name": "Camel 1.8 L Rice Cooker",
+      "model": "SK-701G",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "1.8 L",
+      "price": 1100,
+      "cost": 840,
+      "reorder": 5,
+      "active": true,
+      "warranty": 12,
+      "description": "Camel SK-701G. 1.8 L rice cooker.",
+      "photo": {
+        "src": "/products/catalog/sa-1.jpg",
+        "alt": "Camel SK-701G Rice cooker",
+        "source": "https://www.smappliance.com/products/sk-701g-camel-1-8l-silver-rice-cooker",
+        "representative": false,
+        "author": "Camel / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/sk-701g-camel-1-8l-silver-rice-cooker",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1.8 L",
+        "type": "Rice cooker",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-002",
+      "name": "LG 25 L Smart Inverter Microwave Oven",
+      "model": "MS2595DIS",
+      "brand": "LG",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "25 L",
+      "price": 6900,
+      "cost": 5240,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG MS2595DIS. 25 L microwave oven.",
+      "photo": {
+        "src": "/products/catalog/sa-2.jpg",
+        "alt": "LG MS2595DIS Microwave oven",
+        "source": "https://www.smappliance.com/products/ms2595dis-lg-25l-smart-inverter-microwave-oven",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ms2595dis-lg-25l-smart-inverter-microwave-oven",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "25 L",
+        "type": "Microwave oven",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-003",
+      "name": "Acerpure Chef 5.5 L Air Fryer",
+      "model": "KF754-70W",
+      "brand": "Acerpure",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "5.5 L",
+      "price": 2800,
+      "cost": 2130,
+      "reorder": 5,
+      "active": true,
+      "warranty": 12,
+      "description": "Acerpure KF754-70W. 5.5 L air fryer.",
+      "photo": {
+        "src": "/products/catalog/sa-3.jpg",
+        "alt": "Acerpure KF754-70W Air fryer",
+        "source": "https://www.smappliance.com/products/kf754-70w-acerpure-chef-5-5l-wht-2-in-1-air-fryer",
+        "representative": false,
+        "author": "Acerpure / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/kf754-70w-acerpure-chef-5-5l-wht-2-in-1-air-fryer",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "5.5 L",
+        "type": "Air fryer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-004",
+      "name": "Imarflex Two-Burner Induction Cooker",
+      "model": "IDX-3210C",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "2 burners",
+      "price": 7490,
+      "cost": 5690,
+      "reorder": 4,
+      "active": true,
+      "warranty": 12,
+      "description": "Imarflex IDX-3210C. 2 burners induction cooker.",
+      "photo": {
+        "src": "/products/catalog/sa-4.jpg",
+        "alt": "Imarflex IDX-3210C Induction cooker",
+        "source": "https://www.smappliance.com/products/idx-3210c-imarflex-2-burner-in",
+        "representative": false,
+        "author": "Imarflex / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/idx-3210c-imarflex-2-burner-in",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2 burners",
+        "type": "Induction cooker",
+        "demo": false
+      }
+    }
+  ],
+  "originalSuppliers": [
+    {
+      "id": "DEMO-SUP-AC",
+      "name": "Amihan Cooling Supply",
+      "email": "ac@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-REF",
+      "name": "Hiraya Cold Storage Supply",
+      "email": "ref@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-WM",
+      "name": "Linaw Laundry Equipment",
+      "email": "wm@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-TV",
+      "name": "Sinag Home Entertainment",
+      "email": "tv@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-SA",
+      "name": "Ginhawa Kitchen Supply",
+      "email": "sa@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "BRAND-SUP-3D",
+      "name": "3D",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-ACERPURE",
+      "name": "Acerpure",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-AMERICAN-HOME",
+      "name": "American Home",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-ASAHI",
+      "name": "Asahi",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-CAMEL",
+      "name": "Camel",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-CARRIER",
+      "name": "Carrier",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-CONDURA",
+      "name": "Condura",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-FUJIDENZO",
+      "name": "Fujidenzo",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-IMARFLEX",
+      "name": "Imarflex",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-JISULIFE",
+      "name": "Jisulife",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "DEMO-SUP-AC",
+      "name": "LG",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "DEMO-SUP-REF",
+      "name": "Panasonic",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-PHILIPS",
+      "name": "Philips",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "DEMO-SUP-TV",
+      "name": "Samsung",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-SHARP",
+      "name": "Sharp",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "DEMO-SUP-SA",
+      "name": "Skyworth",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-SONY",
+      "name": "Sony",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "DEMO-SUP-WM",
+      "name": "TCL",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-TEFAL",
+      "name": "Tefal",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    },
+    {
+      "id": "BRAND-SUP-WHIRLPOOL",
+      "name": "Whirlpool",
+      "email": "",
+      "phone": "",
+      "leadDays": 0
+    }
+  ],
+  "products": [
+    {
+      "id": "DEMO-SZ-AC-001",
+      "name": "LG 1 HP Dual Inverter Split-Type Air Conditioner",
+      "model": "HSN/U09ISA",
+      "brand": "LG",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "1 HP",
+      "price": 22000,
+      "cost": 16720,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG HSN/U09ISA. 1 HP split type.",
+      "photo": {
+        "src": "/products/catalog/ac-1.jpg",
+        "alt": "LG HSN/U09ISA Split type",
+        "source": "https://www.smappliance.com/products/hsn-u09isa-lg-1hp-inv-split-ac",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/hsn-u09isa-lg-1hp-inv-split-ac",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1 HP",
+        "type": "Split type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-002",
+      "name": "Panasonic 1.5 HP Inverter Window Air Conditioner",
+      "model": "CW-U1221VPH",
+      "brand": "Panasonic",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "1.5 HP",
+      "price": 36770,
+      "cost": 27950,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic CW-U1221VPH. 1.5 HP window type.",
+      "photo": {
+        "src": "/products/catalog/ac-2.jpg",
+        "alt": "Panasonic CW-U1221VPH Window type",
+        "source": "https://www.smappliance.com/products/cw-u1221vph-panasonic-1-5hp-inv-wnd-std-ac",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/cw-u1221vph-panasonic-1-5hp-inv-wnd-std-ac",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1.5 HP",
+        "type": "Window type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-003",
+      "name": "TCL 2 HP Inverter Window Air Conditioner",
+      "model": "TAC-18CWI/UJE2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "2 HP",
+      "price": 34000,
+      "cost": 25840,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TAC-18CWI/UJE2. 2 HP window type.",
+      "photo": {
+        "src": "/products/catalog/ac-3.jpg",
+        "alt": "TCL TAC-18CWI/UJE2 Window type",
+        "source": "https://www.smappliance.com/products/tac-18cwi-uje2-tcl-2hp-iot-wndw-inv-ac-full-dc",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/tac-18cwi-uje2-tcl-2hp-iot-wndw-inv-ac-full-dc",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2 HP",
+        "type": "Window type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-AC-004",
+      "name": "TCL 2.5 HP AI Inverter Split-Type Air Conditioner",
+      "model": "TAC-25CSD/KEI2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "2.5 HP",
+      "price": 37000,
+      "cost": 28120,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TAC-25CSD/KEI2. 2.5 HP split type.",
+      "photo": {
+        "src": "/products/catalog/ac-4.jpg",
+        "alt": "TCL TAC-25CSD/KEI2 Split type",
+        "source": "https://www.smappliance.com/products/tac-25csd-kei2-tcl-2-5hp-ai-split-inv-ac-full-dc",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/tac-25csd-kei2-tcl-2-5hp-ai-split-inv-ac-full-dc",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2.5 HP",
+        "type": "Split type",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-001",
+      "name": "LG 9.3 cu. ft. Top-Mount Inverter Refrigerator",
+      "model": "RVT-B093MC",
+      "brand": "LG",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "9.3 cu. ft.",
+      "price": 21750,
+      "cost": 16530,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG RVT-B093MC. 9.3 cu. ft. top freezer.",
+      "photo": {
+        "src": "/products/catalog/ref-1.jpg",
+        "alt": "LG RVT-B093MC Top freezer",
+        "source": "https://www.smappliance.com/products/rvt-b093mc-9-3cuft-lg-tmnf-inv-ref",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rvt-b093mc-9-3cuft-lg-tmnf-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "9.3 cu. ft.",
+        "type": "Top freezer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-002",
+      "name": "Panasonic 18.3 cu. ft. French-Door Inverter Refrigerator",
+      "model": "NR-XZ590HGKP",
+      "brand": "Panasonic",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "18.3 cu. ft.",
+      "price": 58700,
+      "cost": 44610,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic NR-XZ590HGKP. 18.3 cu. ft. french door.",
+      "photo": {
+        "src": "/products/catalog/ref-2.jpg",
+        "alt": "Panasonic NR-XZ590HGKP French door",
+        "source": "https://www.smappliance.com/products/nr-xz590hgkp-18-3cuft-panasonic-french-door-inv-ref",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/nr-xz590hgkp-18-3cuft-panasonic-french-door-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "18.3 cu. ft.",
+        "type": "French door",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-003",
+      "name": "Samsung 22.8 cu. ft. Side-by-Side Inverter Refrigerator",
+      "model": "RS70F65QNWTC",
+      "brand": "Samsung",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "22.8 cu. ft.",
+      "price": 66350,
+      "cost": 50430,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung RS70F65QNWTC. 22.8 cu. ft. side by side.",
+      "photo": {
+        "src": "/products/catalog/ref-3.jpg",
+        "alt": "Samsung RS70F65QNWTC Side by side",
+        "source": "https://www.smappliance.com/products/rs70f65qnwtc-22-8cuft-samsung-sbs-inv-ref",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rs70f65qnwtc-22-8cuft-samsung-sbs-inv-ref",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "22.8 cu. ft.",
+        "type": "Side by side",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-REF-004",
+      "name": "Samsung 24 cu. ft. Bespoke French-Door Refrigerator",
+      "model": "RF65DB90B022TC",
+      "brand": "Samsung",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "24 cu. ft.",
+      "price": 90000,
+      "cost": 68400,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung RF65DB90B022TC. 24 cu. ft. french door.",
+      "photo": {
+        "src": "/products/catalog/ref-4.jpg",
+        "alt": "Samsung RF65DB90B022TC French door",
+        "source": "https://www.smappliance.com/products/rf65db90b022tc-24cuft-samsung-bespoke-french-door",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/rf65db90b022tc-24cuft-samsung-bespoke-french-door",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "24 cu. ft.",
+        "type": "French door",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-001",
+      "name": "LG 8 kg Front-Load AI Inverter Washing Machine",
+      "model": "FV1208S4W",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "8 kg",
+      "price": 25000,
+      "cost": 19000,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG FV1208S4W. 8 kg front load.",
+      "photo": {
+        "src": "/products/catalog/wm-1.jpg",
+        "alt": "LG FV1208S4W Front load",
+        "source": "https://www.smappliance.com/products/fv1208s4w-lg-8kg-frontload-inv-ai-washer",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/fv1208s4w-lg-8kg-frontload-inv-ai-washer",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "8 kg",
+        "type": "Front load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-002",
+      "name": "LG 8.5 kg Top-Load Smart Inverter Washing Machine",
+      "model": "T2185VBTB",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "8.5 kg",
+      "price": 14500,
+      "cost": 11020,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG T2185VBTB. 8.5 kg top load.",
+      "photo": {
+        "src": "/products/catalog/wm-2.jpg",
+        "alt": "LG T2185VBTB Top load",
+        "source": "https://www.smappliance.com/products/t2185vbtb-lg-8-5kg-topload-smart-inv-wm",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/t2185vbtb-lg-8-5kg-topload-smart-inv-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "8.5 kg",
+        "type": "Top load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-003",
+      "name": "TCL 12 kg Inverter Top-Load Washing Machine",
+      "model": "TWA120-P430DW",
+      "brand": "TCL",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "12 kg",
+      "price": 22000,
+      "cost": 16720,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "TCL TWA120-P430DW. 12 kg top load.",
+      "photo": {
+        "src": "/products/catalog/wm-3.jpg",
+        "alt": "TCL TWA120-P430DW Top load",
+        "source": "https://www.smappliance.com/products/twa120-p430dw-tcl-12kg-inv-topload-wm",
+        "representative": false,
+        "author": "TCL / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/twa120-p430dw-tcl-12kg-inv-topload-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "12 kg",
+        "type": "Top load",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-WM-004",
+      "name": "Panasonic 12/7 kg Inverter Washer Dryer",
+      "model": "NA-S24DW1BPH",
+      "brand": "Panasonic",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "12 kg wash / 7 kg dry",
+      "price": 51000,
+      "cost": 38760,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Panasonic NA-S24DW1BPH. 12 kg wash / 7 kg dry washer dryer.",
+      "photo": {
+        "src": "/products/catalog/wm-4.jpg",
+        "alt": "Panasonic NA-S24DW1BPH Washer dryer",
+        "source": "https://www.smappliance.com/products/na-s24dw1bph-panasonic-12-7kg-combi-inv-wm",
+        "representative": false,
+        "author": "Panasonic / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/na-s24dw1bph-panasonic-12-7kg-combi-inv-wm",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "12 kg wash / 7 kg dry",
+        "type": "Washer dryer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-001",
+      "name": "Samsung 32-inch HD Smart TV",
+      "model": "LS32H5000FGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "32 inch",
+      "price": 10990,
+      "cost": 8350,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung LS32H5000FGXXP. 32 inch smart tv.",
+      "photo": {
+        "src": "/products/catalog/tv-1.jpg",
+        "alt": "Samsung LS32H5000FGXXP Smart TV",
+        "source": "https://www.smappliance.com/products/ls32h5000fgxxp-samsung-32-hd-smart-tv-60hz",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ls32h5000fgxxp-samsung-32-hd-smart-tv-60hz",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "32 inch",
+        "type": "Smart TV",
+        "display": "LED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-002",
+      "name": "Skyworth 43-inch QLED Google TV",
+      "model": "43QF72K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "43 inch",
+      "price": 16990,
+      "cost": 12910,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "Skyworth 43QF72K. 43 inch google tv.",
+      "photo": {
+        "src": "/products/catalog/tv-2.jpg",
+        "alt": "Skyworth 43QF72K Google TV",
+        "source": "https://www.smappliance.com/products/led-43qf72k-skyworth-43-qled-google-tv",
+        "representative": false,
+        "author": "Skyworth / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/led-43qf72k-skyworth-43-qled-google-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "43 inch",
+        "type": "Google TV",
+        "display": "QLED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-003",
+      "name": "Skyworth 50-inch 4K QLED Google TV",
+      "model": "50Q72K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "50 inch",
+      "price": 26990,
+      "cost": 20510,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Skyworth 50Q72K. 50 inch google tv.",
+      "photo": {
+        "src": "/products/catalog/tv-3.jpg",
+        "alt": "Skyworth 50Q72K Google TV",
+        "source": "https://www.smappliance.com/products/led-50q72k-skyworth-50-4k-qled-google-tv",
+        "representative": false,
+        "author": "Skyworth / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/led-50q72k-skyworth-50-4k-qled-google-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "50 inch",
+        "type": "Google TV",
+        "display": "QLED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-TV-004",
+      "name": "Samsung 55-inch Mini LED 4K Smart TV",
+      "model": "UA55M70HAGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "55 inch",
+      "price": 27990,
+      "cost": 21270,
+      "reorder": 2,
+      "active": true,
+      "warranty": 12,
+      "description": "Samsung UA55M70HAGXXP. 55 inch smart tv.",
+      "photo": {
+        "src": "/products/catalog/tv-4.jpg",
+        "alt": "Samsung UA55M70HAGXXP Smart TV",
+        "source": "https://www.smappliance.com/products/ua55m70hagxxp-samsung-55-miniled-4k-smart-tv",
+        "representative": false,
+        "author": "Samsung / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ua55m70hagxxp-samsung-55-miniled-4k-smart-tv",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "55 inch",
+        "type": "Smart TV",
+        "display": "Mini LED",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-001",
+      "name": "Camel 1.8 L Rice Cooker",
+      "model": "SK-701G",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "1.8 L",
+      "price": 1100,
+      "cost": 840,
+      "reorder": 5,
+      "active": true,
+      "warranty": 12,
+      "description": "Camel SK-701G. 1.8 L rice cooker.",
+      "photo": {
+        "src": "/products/catalog/sa-1.jpg",
+        "alt": "Camel SK-701G Rice cooker",
+        "source": "https://www.smappliance.com/products/sk-701g-camel-1-8l-silver-rice-cooker",
+        "representative": false,
+        "author": "Camel / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/sk-701g-camel-1-8l-silver-rice-cooker",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "1.8 L",
+        "type": "Rice cooker",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-002",
+      "name": "LG 25 L Smart Inverter Microwave Oven",
+      "model": "MS2595DIS",
+      "brand": "LG",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "25 L",
+      "price": 6900,
+      "cost": 5240,
+      "reorder": 3,
+      "active": true,
+      "warranty": 12,
+      "description": "LG MS2595DIS. 25 L microwave oven.",
+      "photo": {
+        "src": "/products/catalog/sa-2.jpg",
+        "alt": "LG MS2595DIS Microwave oven",
+        "source": "https://www.smappliance.com/products/ms2595dis-lg-25l-smart-inverter-microwave-oven",
+        "representative": false,
+        "author": "LG / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/ms2595dis-lg-25l-smart-inverter-microwave-oven",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "25 L",
+        "type": "Microwave oven",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-003",
+      "name": "Acerpure Chef 5.5 L Air Fryer",
+      "model": "KF754-70W",
+      "brand": "Acerpure",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ACERPURE",
+      "capacity": "5.5 L",
+      "price": 2800,
+      "cost": 2130,
+      "reorder": 5,
+      "active": true,
+      "warranty": 12,
+      "description": "Acerpure KF754-70W. 5.5 L air fryer.",
+      "photo": {
+        "src": "/products/catalog/sa-3.jpg",
+        "alt": "Acerpure KF754-70W Air fryer",
+        "source": "https://www.smappliance.com/products/kf754-70w-acerpure-chef-5-5l-wht-2-in-1-air-fryer",
+        "representative": false,
+        "author": "Acerpure / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/kf754-70w-acerpure-chef-5-5l-wht-2-in-1-air-fryer",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "5.5 L",
+        "type": "Air fryer",
+        "demo": false
+      }
+    },
+    {
+      "id": "DEMO-SZ-SA-004",
+      "name": "Imarflex Two-Burner Induction Cooker",
+      "model": "IDX-3210C",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-IMARFLEX",
+      "capacity": "2 burners",
+      "price": 7490,
+      "cost": 5690,
+      "reorder": 4,
+      "active": true,
+      "warranty": 12,
+      "description": "Imarflex IDX-3210C. 2 burners induction cooker.",
+      "photo": {
+        "src": "/products/catalog/sa-4.jpg",
+        "alt": "Imarflex IDX-3210C Induction cooker",
+        "source": "https://www.smappliance.com/products/idx-3210c-imarflex-2-burner-in",
+        "representative": false,
+        "author": "Imarflex / SM Appliance",
+        "license": "Product image source",
+        "licenseUrl": "https://www.smappliance.com/products/idx-3210c-imarflex-2-burner-in",
+        "changes": "Image from the matching product listing; copyright remains with its owner."
+      },
+      "specs": {
+        "capacity": "2 burners",
+        "type": "Induction cooker",
+        "demo": false
+      }
+    },
+    {
+      "id": "CATALOG-SM-7706414612687",
+      "name": "TAC-24CWI/UJE2 TCL 2.5HP iOT WNDW INV AC FULL DC",
+      "model": "TAC-24CWI/UJE2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "2.5HP",
+      "price": 33995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL TAC-24CWI/UJE2. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "2.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7706414612687.jpg",
+        "alt": "TAC-24CWI/UJE2 TCL 2.5HP iOT WNDW INV AC FULL DC",
+        "source": "https://www.smappliance.com/products/tac-24cwi-uje2-tcl-2-5hp-iot-wndw-inv-ac-full-dc",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/tac-24cwi-uje2-tcl-2-5hp-iot-wndw-inv-ac-full-dc",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7964989292751",
+      "name": "AR70H13D1HWN/XTC SAMSUNG 1.5HP INV SPLIT AC",
+      "model": "AR70H13D1HWN/XTC",
+      "brand": "Samsung",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "1.5HP",
+      "price": 29995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung AR70H13D1HWN/XTC. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7964989292751.jpg",
+        "alt": "AR70H13D1HWN/XTC SAMSUNG 1.5HP INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/ar70h13d1hwn-xtc-samsung-1-5hp-inv-split-ac",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ar70h13d1hwn-xtc-samsung-1-5hp-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7805457694927",
+      "name": "HSN/U18ISA LG 2HP INV SPLIT AC",
+      "model": "HSN/U18ISA",
+      "brand": "LG",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "2HP",
+      "price": 37995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG HSN/U18ISA. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "2HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7805457694927.jpg",
+        "alt": "HSN/U18ISA LG 2HP INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/hsn-u18isa-lg-2hp-inv-split-ac",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/hsn-u18isa-lg-2hp-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7558649807055",
+      "name": "42/38CAC012308-1 CARRIER 1.5HP SPLIT INV AC OPTIMA",
+      "model": "42/38CAC012308-1",
+      "brand": "Carrier",
+      "category": "Air Conditioners",
+      "supplierId": "BRAND-SUP-CARRIER",
+      "capacity": "1.5HP",
+      "price": 36340,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Carrier 42/38CAC012308-1. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7558649807055.jpg",
+        "alt": "42/38CAC012308-1 CARRIER 1.5HP SPLIT INV AC OPTIMA",
+        "source": "https://www.smappliance.com/products/42-38cac012308-carrier-1-5hp-split-inv-ac-optima",
+        "author": "Carrier / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/42-38cac012308-carrier-1-5hp-split-inv-ac-optima",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947049271503",
+      "name": "CS/CU-TU12CKQ PANASONIC 1.5HP STD INV SPLIT AC",
+      "model": "CS/CU-TU12CKQ",
+      "brand": "Panasonic",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "1.5HP",
+      "price": 44365,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic CS/CU-TU12CKQ. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947049271503.jpg",
+        "alt": "CS/CU-TU12CKQ PANASONIC 1.5HP STD INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/cs-cu-tu12ckq-panasonic-1-5hp-std-inv-split-ac",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/cs-cu-tu12ckq-panasonic-1-5hp-std-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7859496583375",
+      "name": "TAC-06CWI/UB2 TCL 0.6HP AI WNDW INV AC TD",
+      "model": "TAC-06CWI/UB2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "0.6HP",
+      "price": 14297,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL TAC-06CWI/UB2. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "0.6HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7859496583375.jpg",
+        "alt": "TAC-06CWI/UB2 TCL 0.6HP AI WNDW INV AC TD",
+        "source": "https://www.smappliance.com/products/tac-06cwi-ub2-tcl-0-6hp-ai-wndw-inv-ac-td",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/tac-06cwi-ub2-tcl-0-6hp-ai-wndw-inv-ac-td",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7850478207183",
+      "name": "AR60H18D1FWN/XTC SAMSUNG 2HP INV SPLIT AC",
+      "model": "AR60H18D1FWN/XTC",
+      "brand": "Samsung",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "2HP",
+      "price": 41995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung AR60H18D1FWN/XTC. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "2HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7850478207183.jpg",
+        "alt": "AR60H18D1FWN/XTC SAMSUNG 2HP INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/ar60h18d1fwn-xtc-samsung-2hp-inv-split-ac",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ar60h18d1fwn-xtc-samsung-2hp-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7945689497807",
+      "name": "WCART009EEV CARRIER 1HP WINDOW TYPE INVERTER AIRCO",
+      "model": "WCART009EEV",
+      "brand": "Carrier",
+      "category": "Air Conditioners",
+      "supplierId": "BRAND-SUP-CARRIER",
+      "capacity": "1HP",
+      "price": 31920,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Carrier WCART009EEV. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7945689497807.jpg",
+        "alt": "WCART009EEV CARRIER 1HP WINDOW TYPE INVERTER AIRCO",
+        "source": "https://www.smappliance.com/products/wcart009eev-carrier-1hp-window-type-inverter-airco",
+        "author": "Carrier / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wcart009eev-carrier-1hp-window-type-inverter-airco",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7915092246735",
+      "name": "CS/CU-TU9CKQ PANASONIC 1HP STD INV SPLIT AC",
+      "model": "CS/CU-TU9CKQ",
+      "brand": "Panasonic",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "1HP",
+      "price": 38145,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic CS/CU-TU9CKQ. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7915092246735.jpg",
+        "alt": "CS/CU-TU9CKQ PANASONIC 1HP STD INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/cs-cu-tu9ckq-panasonic-1hp-std-inv-split-ac",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/cs-cu-tu9ckq-panasonic-1hp-std-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7724055822543",
+      "name": "TAC-13CSD/KEI2 TCL 1.5HP AI SPLIT INV AC FULL DC",
+      "model": "TAC-13CSD/KEI2",
+      "brand": "TCL",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "1.5HP",
+      "price": 22995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL TAC-13CSD/KEI2. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "1.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7724055822543.jpg",
+        "alt": "TAC-13CSD/KEI2 TCL 1.5HP AI SPLIT INV AC FULL DC",
+        "source": "https://www.smappliance.com/products/tac-13csd-kei2-tcl-1-5hp-ai-split-inv-ac-full-dc",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/tac-13csd-kei2-tcl-1-5hp-ai-split-inv-ac-full-dc",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7945004548303",
+      "name": "AR70H18D1HWN/XTC SAMSUNG 2HP INV SPLIT AC",
+      "model": "AR70H18D1HWN/XTC",
+      "brand": "Samsung",
+      "category": "Air Conditioners",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "2HP",
+      "price": 43995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung AR70H18D1HWN/XTC. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "2HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7945004548303.jpg",
+        "alt": "AR70H18D1HWN/XTC SAMSUNG 2HP INV SPLIT AC",
+        "source": "https://www.smappliance.com/products/ar70h18d1hwn-xtc-samsung-2hp-inv-split-ac",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ar70h18d1hwn-xtc-samsung-2hp-inv-split-ac",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7920884318415",
+      "name": "WCART006EEV CARRIER 0.5HP WDW INV AC TD OPTIMA",
+      "model": "WCART006EEV",
+      "brand": "Carrier",
+      "category": "Air Conditioners",
+      "supplierId": "BRAND-SUP-CARRIER",
+      "capacity": "0.5HP",
+      "price": 16245,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Carrier WCART006EEV. Air conditioner.",
+      "specs": {
+        "type": "Air conditioner",
+        "capacity": "0.5HP",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7920884318415.jpg",
+        "alt": "WCART006EEV CARRIER 0.5HP WDW INV AC TD OPTIMA",
+        "source": "https://www.smappliance.com/products/wcart006eev-carrier-0-5hp-wdw-inv-ac-td-optima",
+        "author": "Carrier / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wcart006eev-carrier-0-5hp-wdw-inv-ac-td-optima",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7920844767439",
+      "name": "CTF119ICG 11.9CUFT CONDURA TMNF INV REF",
+      "model": "CTF119ICG",
+      "brand": "Condura",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-CONDURA",
+      "capacity": "11.9CUFT",
+      "price": 29195,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Condura CTF119ICG. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "11.9CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7920844767439.jpg",
+        "alt": "CTF119ICG 11.9CUFT CONDURA TMNF INV REF",
+        "source": "https://www.smappliance.com/products/ctf119icg-11-9cuft-condura-tmnf-inv-ref",
+        "author": "Condura / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ctf119icg-11-9cuft-condura-tmnf-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7739115438287",
+      "name": "CCF180DCi 18CUFT CONDURA DC INV CHEST FREEZER",
+      "model": "CCF180DCi",
+      "brand": "Condura",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-CONDURA",
+      "capacity": "18CUFT",
+      "price": 37795,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Condura CCF180DCi. Chest freezer.",
+      "specs": {
+        "type": "Chest freezer",
+        "capacity": "18CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7739115438287.png",
+        "alt": "CCF180DCi 18CUFT CONDURA DC INV CHEST FREEZER",
+        "source": "https://www.smappliance.com/products/ccf180dci-18cuft-condura-dc-inv-chest-freezer",
+        "author": "Condura / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ccf180dci-18cuft-condura-dc-inv-chest-freezer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7646849532111",
+      "name": "RVS-G245PZ 24.5CUFT LG SIDE BY SIDE INVERTER REF",
+      "model": "RVS-G245PZ",
+      "brand": "LG",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "24.5CUFT",
+      "price": 95395,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG RVS-G245PZ. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "24.5CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7646849532111.jpg",
+        "alt": "RVS-G245PZ 24.5CUFT LG SIDE BY SIDE INVERTER REF",
+        "source": "https://www.smappliance.com/products/rvs-g245pz-24-5cuft-lg-side-by-side-inverter-ref",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rvs-g245pz-24-5cuft-lg-side-by-side-inverter-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7561294741711",
+      "name": "NR-WY720ZMMP 25.7CUFT PANASONIC MULTI DOOR INV REF",
+      "model": "NR-WY720ZMMP",
+      "brand": "Panasonic",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "25.7CUFT",
+      "price": 143995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic NR-WY720ZMMP. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "25.7CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7561294741711.jpg",
+        "alt": "NR-WY720ZMMP 25.7CUFT PANASONIC MULTI DOOR INV REF",
+        "source": "https://www.smappliance.com/products/nr-wy720zmmp-25-7cuft-panasonic-multi-door-inv-ref",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/nr-wy720zmmp-25-7cuft-panasonic-multi-door-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7948919406799",
+      "name": "ISUP-85H 8.5CUFT FUJIDENZO SHOWCASE CHILLER HD INV",
+      "model": "ISUP-85H",
+      "brand": "Fujidenzo",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-FUJIDENZO",
+      "capacity": "8.5CUFT",
+      "price": 24095,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Fujidenzo ISUP-85H. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "8.5CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7948919406799.jpg",
+        "alt": "ISUP-85H 8.5CUFT FUJIDENZO SHOWCASE CHILLER HD INV",
+        "source": "https://www.smappliance.com/products/isup-85h-8-5cuft-fujidenzo-showcase-chiller-hd-inv",
+        "author": "Fujidenzo / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/isup-85h-8-5cuft-fujidenzo-showcase-chiller-hd-inv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7742890770639",
+      "name": "RB45DG600ES9TC 16.2CUFT SAMSUNG BMF INV REF",
+      "model": "RB45DG600ES9TC",
+      "brand": "Samsung",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "16.2CUFT",
+      "price": 38495,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung RB45DG600ES9TC. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "16.2CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7742890770639.jpg",
+        "alt": "RB45DG600ES9TC 16.2CUFT SAMSUNG BMF INV REF",
+        "source": "https://www.smappliance.com/products/rb45dg600es9tc-16-2cuft-samsung-bmf-inv-ref",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rb45dg600es9tc-16-2cuft-samsung-bmf-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7811743187151",
+      "name": "IFC-110GDF 11CUFT FUJIDENZO INVERTER CHEST FREEZER",
+      "model": "IFC-110GDF",
+      "brand": "Fujidenzo",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-FUJIDENZO",
+      "capacity": "11CUFT",
+      "price": 19900,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Fujidenzo IFC-110GDF. Chest freezer.",
+      "specs": {
+        "type": "Chest freezer",
+        "capacity": "11CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7811743187151.jpg",
+        "alt": "IFC-110GDF 11CUFT FUJIDENZO INVERTER CHEST FREEZER",
+        "source": "https://www.smappliance.com/products/ifc-110gdf-11cuft-fujidenzo-inverter-chest-freezer",
+        "author": "Fujidenzo / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ifc-110gdf-11cuft-fujidenzo-inverter-chest-freezer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7722394845391",
+      "name": "CSS207i 19.4CUFT CONDURA SBS INV REF-BLK GLASS",
+      "model": "CSS207i",
+      "brand": "Condura",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-CONDURA",
+      "capacity": "19.4CUFT",
+      "price": 47695,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Condura CSS207i. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "19.4CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7722394845391.jpg",
+        "alt": "CSS207i 19.4CUFT CONDURA SBS INV REF-BLK GLASS",
+        "source": "https://www.smappliance.com/products/css207i-19-4cuft-condura-sbs-inv-ref-blk-glass",
+        "author": "Condura / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/css207i-19-4cuft-condura-sbs-inv-ref-blk-glass",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7559625834703",
+      "name": "RVF-X208MC 20.8CUFT LG FRENCH DOOR INVERTER REF",
+      "model": "RVF-X208MC",
+      "brand": "LG",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "20.8CUFT",
+      "price": 111995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG RVF-X208MC. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "20.8CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7559625834703.jpg",
+        "alt": "RVF-X208MC 20.8CUFT LG FRENCH DOOR INVERTER REF",
+        "source": "https://www.smappliance.com/products/rvf-x208mc-20-8cuft-lg-french-door-inverter-ref",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rvf-x208mc-20-8cuft-lg-french-door-inverter-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7844814094543",
+      "name": "NR-BX471HWKP 14.8CUFT PANASONIC BMF INV REF",
+      "model": "NR-BX471HWKP",
+      "brand": "Panasonic",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "14.8CUFT",
+      "price": 42695,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic NR-BX471HWKP. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "14.8CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7844814094543.jpg",
+        "alt": "NR-BX471HWKP 14.8CUFT PANASONIC BMF INV REF",
+        "source": "https://www.smappliance.com/products/nr-bx471hwkp-14-8cuft-panasonic-bmf-inv-ref",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/nr-bx471hwkp-14-8cuft-panasonic-bmf-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7948364316879",
+      "name": "CTF650i 6.3CUFT CONDURA TMNF INV REF",
+      "model": "CTF650i",
+      "brand": "Condura",
+      "category": "Refrigerators",
+      "supplierId": "BRAND-SUP-CONDURA",
+      "capacity": "6.3CUFT",
+      "price": 16695,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Condura CTF650i. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "6.3CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7948364316879.jpg",
+        "alt": "CTF650i 6.3CUFT CONDURA TMNF INV REF",
+        "source": "https://www.smappliance.com/products/ctf650i-6-3cuft-condura-tmnf-inv-ref",
+        "author": "Condura / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ctf650i-6-3cuft-condura-tmnf-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7573221933263",
+      "name": "RVS-B245DG1 24.5CUFT LG SIDE BY SIDE INV REF",
+      "model": "RVS-B245DG1",
+      "brand": "LG",
+      "category": "Refrigerators",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "24.5CUFT",
+      "price": 56150,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG RVS-B245DG1. Refrigerator.",
+      "specs": {
+        "type": "Refrigerator",
+        "capacity": "24.5CUFT",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7573221933263.jpg",
+        "alt": "RVS-B245DG1 24.5CUFT LG SIDE BY SIDE INV REF",
+        "source": "https://www.smappliance.com/products/rvs-b245dg1-24-5cuft-lg-side-by-side-inv-ref",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rvs-b245dg1-24-5cuft-lg-side-by-side-inv-ref",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7868957655247",
+      "name": "F2520RNTG LG 20/10KG COMBI INV WASHER DRYER",
+      "model": "F2520RNTG",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "20/10KG",
+      "price": 60495,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG F2520RNTG. Washer dryer.",
+      "specs": {
+        "type": "Washer dryer",
+        "capacity": "20/10KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7868957655247.jpg",
+        "alt": "F2520RNTG LG 20/10KG COMBI INV WASHER DRYER",
+        "source": "https://www.smappliance.com/products/f2520rntg-lg-20-10kg-front-load-combo-washer-dryer",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/f2520rntg-lg-20-10kg-front-load-combo-washer-dryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7983489548495",
+      "name": "TWA85-F430W TCL 8.5KG TOPLOAD WM",
+      "model": "TWA85-F430W",
+      "brand": "TCL",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "8.5KG",
+      "price": 14395,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL TWA85-F430W. Top load.",
+      "specs": {
+        "type": "Top load",
+        "capacity": "8.5KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7983489548495.jpg",
+        "alt": "TWA85-F430W TCL 8.5KG TOPLOAD WM",
+        "source": "https://www.smappliance.com/products/twa85-f430w-tcl-8-5kg-topload-wm",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/twa85-f430w-tcl-8-5kg-topload-wm",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7023980544207",
+      "name": "WD16T6300GP/TC 16/10KG SAMSUNG COMBI AI INV WM DRY",
+      "model": "WD16T6300GP/TC",
+      "brand": "Samsung",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "16/10KG",
+      "price": 60995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung WD16T6300GP/TC. Washer dryer.",
+      "specs": {
+        "type": "Washer dryer",
+        "capacity": "16/10KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7023980544207.jpg",
+        "alt": "WD16T6300GP/TC 16/10KG SAMSUNG COMBI AI INV WM DRY",
+        "source": "https://www.smappliance.com/products/wd16t6300gp-tc-16-10kg-samsung-combi-ai-inv-wm-dry",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wd16t6300gp-tc-16-10kg-samsung-combi-ai-inv-wm-dry",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7968161628367",
+      "name": "NA-S20DG1BPH PANASONIC 10/7KG COMBI INV WM",
+      "model": "NA-S20DG1BPH",
+      "brand": "Panasonic",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "10/7KG",
+      "price": 41495,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic NA-S20DG1BPH. Washer dryer.",
+      "specs": {
+        "type": "Washer dryer",
+        "capacity": "10/7KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7968161628367.jpg",
+        "alt": "NA-S20DG1BPH PANASONIC 10/7KG COMBI INV WM",
+        "source": "https://www.smappliance.com/products/na-s20dg1bph-panasonic-10-7kg-combi-inv-wm",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/na-s20dg1bph-panasonic-10-7kg-combi-inv-wm",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7170527264975",
+      "name": "AWD-72AWP WHIRLPOOL FRONT LOAD DRYER",
+      "model": "AWD-72AWP",
+      "brand": "Whirlpool",
+      "category": "Washing Machines",
+      "supplierId": "BRAND-SUP-WHIRLPOOL",
+      "capacity": "Not recorded",
+      "price": 24295,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Whirlpool AWD-72AWP. Dryer.",
+      "specs": {
+        "type": "Dryer",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7170527264975.jpg",
+        "alt": "AWD-72AWP WHIRLPOOL FRONT LOAD DRYER",
+        "source": "https://www.smappliance.com/products/awd-72awp-whirlpool-front-load-dryer",
+        "author": "Whirlpool / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/awd-72awp-whirlpool-front-load-dryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-6924263063759",
+      "name": "ES-D9518(WH) 9.5KG SHARP SPIN DRYER",
+      "model": "ES-D9518(WH)",
+      "brand": "Sharp",
+      "category": "Washing Machines",
+      "supplierId": "BRAND-SUP-SHARP",
+      "capacity": "9.5KG",
+      "price": 6010,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Sharp ES-D9518(WH). Washer / dryer.",
+      "specs": {
+        "type": "Washer / dryer",
+        "capacity": "9.5KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/6924263063759.jpg",
+        "alt": "ES-D9518(WH) 9.5KG SHARP SPIN DRYER",
+        "source": "https://www.smappliance.com/products/es-d9518wh-9-5kg-sharp-spin-dryer",
+        "author": "Sharp / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/es-d9518wh-9-5kg-sharp-spin-dryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7731136659663",
+      "name": "JWS-1300 FUJIDENZO 13KG MEGA SINGLE TUB",
+      "model": "JWS-1300",
+      "brand": "Fujidenzo",
+      "category": "Washing Machines",
+      "supplierId": "BRAND-SUP-FUJIDENZO",
+      "capacity": "13KG",
+      "price": 8295,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Fujidenzo JWS-1300. Single tub.",
+      "specs": {
+        "type": "Single tub",
+        "capacity": "13KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7731136659663.jpg",
+        "alt": "JWS-1300 FUJIDENZO 13KG MEGA SINGLE TUB",
+        "source": "https://www.smappliance.com/products/jws-1300-fujidenzo-13kg-mega-single-tub",
+        "author": "Fujidenzo / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/jws-1300-fujidenzo-13kg-mega-single-tub",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7870474911951",
+      "name": "F2515SNEG LG 15KG FRONTLOAD AI INV WASHER",
+      "model": "F2515SNEG",
+      "brand": "LG",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "15KG",
+      "price": 47995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG F2515SNEG. Front load.",
+      "specs": {
+        "type": "Front load",
+        "capacity": "15KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7870474911951.jpg",
+        "alt": "F2515SNEG LG 15KG FRONTLOAD AI INV WASHER",
+        "source": "https://www.smappliance.com/products/f2515sneg-lg-15kg-frontload-ai-inv-washer",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/f2515sneg-lg-15kg-frontload-ai-inv-washer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7967004688591",
+      "name": "TWF105-S30DW TCL 10.5KG FRONTLOAD INV WM",
+      "model": "TWF105-S30DW",
+      "brand": "TCL",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "10.5KG",
+      "price": 23995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL TWF105-S30DW. Front load.",
+      "specs": {
+        "type": "Front load",
+        "capacity": "10.5KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7967004688591.jpg",
+        "alt": "TWF105-S30DW TCL 10.5KG FRONTLOAD INV WM",
+        "source": "https://www.smappliance.com/products/twf105-s30dw-tcl-10-5kg-frontload-inv-wm",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/twf105-s30dw-tcl-10-5kg-frontload-inv-wm",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7677783015631",
+      "name": "WW13BB944DGBTC SAMSUNG BESPOKE 13KG FL AI INV WM",
+      "model": "WW13BB944DGBTC",
+      "brand": "Samsung",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "13KG",
+      "price": 52395,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung WW13BB944DGBTC. Washer / dryer.",
+      "specs": {
+        "type": "Washer / dryer",
+        "capacity": "13KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7677783015631.jpg",
+        "alt": "WW13BB944DGBTC SAMSUNG BESPOKE 13KG FL AI INV WM",
+        "source": "https://www.smappliance.com/products/ww13bb944dgbtc-samsung-bespoke-13kg-fl-ai-inv-wm",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ww13bb944dgbtc-samsung-bespoke-13kg-fl-ai-inv-wm",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7870522294479",
+      "name": "NH-XE21R1 PANASONIC 10.5KG HEATPUMP INV DRYER",
+      "model": "NH-XE21R1",
+      "brand": "Panasonic",
+      "category": "Washing Machines",
+      "supplierId": "DEMO-SUP-REF",
+      "capacity": "10.5KG",
+      "price": 51995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Panasonic NH-XE21R1. Heat-pump dryer.",
+      "specs": {
+        "type": "Heat-pump dryer",
+        "capacity": "10.5KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7870522294479.jpg",
+        "alt": "NH-XE21R1 PANASONIC 10.5KG HEATPUMP INV DRYER",
+        "source": "https://www.smappliance.com/products/nh-xe21r1-panasonic-10-5kg-heatpump-inv-dryer",
+        "author": "Panasonic / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/nh-xe21r1-panasonic-10-5kg-heatpump-inv-dryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947763187919",
+      "name": "WFRB752BHW/3 WHIRLPOOL 7.5KG FRONTLOAD INV WM",
+      "model": "WFRB752BHW/3",
+      "brand": "Whirlpool",
+      "category": "Washing Machines",
+      "supplierId": "BRAND-SUP-WHIRLPOOL",
+      "capacity": "7.5KG",
+      "price": 25995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Whirlpool WFRB752BHW/3. Front load.",
+      "specs": {
+        "type": "Front load",
+        "capacity": "7.5KG",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947763187919.jpg",
+        "alt": "WFRB752BHW/3 WHIRLPOOL 7.5KG FRONTLOAD INV WM",
+        "source": "https://www.smappliance.com/products/wfrb752bhw-3-whirlpool-7-5kg-frontload-inv-wm",
+        "author": "Whirlpool / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wfrb752bhw-3-whirlpool-7-5kg-frontload-inv-wm",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7995777122511",
+      "name": "LED 75X79K SKYWORTH 75\" QD MINI LED 120HZ GOOGLE TV",
+      "model": "75X79K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "75 inch",
+      "price": 68990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Skyworth 75X79K. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "75 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7995777122511.jpg",
+        "alt": "LED 75X79K SKYWORTH 75\" QD MINI LED 120HZ GOOGLE TV",
+        "source": "https://www.smappliance.com/products/led-75x79k-skyworth-75-qd-mini-led-120hz-google-tv",
+        "author": "Skyworth / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/led-75x79k-skyworth-75-qd-mini-led-120hz-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7904018038991",
+      "name": "UA50U8500HGXXP SAMSUNG 50`` CRYSTAL UHD 4K SMART TV",
+      "model": "UA50U8500HGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "50 inch",
+      "price": 24390,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung UA50U8500HGXXP. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "50 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7904018038991.jpg",
+        "alt": "UA50U8500HGXXP SAMSUNG 50`` CRYSTAL UHD 4K SMART TV",
+        "source": "https://www.smappliance.com/products/ua50u8500hgxxp-samsung-50-crystal-uhd-4k-smart-tv",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ua50u8500hgxxp-samsung-50-crystal-uhd-4k-smart-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7904617464015",
+      "name": "LED-43S5K TCL 43`` QLED FHD GOOGLE TV",
+      "model": "43S5K",
+      "brand": "TCL",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "43 inch",
+      "price": 16990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL 43S5K. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "43 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7904617464015.jpg",
+        "alt": "LED-43S5K TCL 43`` QLED FHD GOOGLE TV",
+        "source": "https://www.smappliance.com/products/led-43s5k-tcl-43-qled-fhd-google-tv",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/led-43s5k-tcl-43-qled-fhd-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7963739947215",
+      "name": "55QNED80BSA LG 55\" QNED 4K AI SMART TV",
+      "model": "55QNED80BSA",
+      "brand": "LG",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "55 inch",
+      "price": 34990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG 55QNED80BSA. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "55 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7963739947215.jpg",
+        "alt": "55QNED80BSA LG 55\" QNED 4K AI SMART TV",
+        "source": "https://www.smappliance.com/products/55qned80bsa-lg-55-qned-4k-ai-smart-tv",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/55qned80bsa-lg-55-qned-4k-ai-smart-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947759550671",
+      "name": "K-65XR50 SONY 65\" 4K MINI LED GOOGLE TV",
+      "model": "K-65XR50",
+      "brand": "Sony",
+      "category": "Televisions",
+      "supplierId": "BRAND-SUP-SONY",
+      "capacity": "65 inch",
+      "price": 89990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Sony K-65XR50. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "65 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947759550671.jpg",
+        "alt": "K-65XR50 SONY 65\" 4K MINI LED GOOGLE TV",
+        "source": "https://www.smappliance.com/products/k-65xr50-sony-65-4k-mini-led-google-tv",
+        "author": "Sony / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/k-65xr50-sony-65-4k-mini-led-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7995753988303",
+      "name": "LED 65X79K SKYWORTH 65\" QD MINI LED 120HZ GOOGLE TV",
+      "model": "65X79K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "65 inch",
+      "price": 56990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Skyworth 65X79K. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "65 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7995753988303.jpg",
+        "alt": "LED 65X79K SKYWORTH 65\" QD MINI LED 120HZ GOOGLE TV",
+        "source": "https://www.smappliance.com/products/led-65x79k-skyworth-65-qd-mini-led-120hz-google-tv",
+        "author": "Skyworth / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/led-65x79k-skyworth-65-qd-mini-led-120hz-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7935648235727",
+      "name": "UA98U9000HGXXP SAMSUNG 98\" CRYSTAL UHD 4K SMART TV",
+      "model": "UA98U9000HGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "98 inch",
+      "price": 143990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung UA98U9000HGXXP. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "98 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7935648235727.jpg",
+        "alt": "UA98U9000HGXXP SAMSUNG 98\" CRYSTAL UHD 4K SMART TV",
+        "source": "https://www.smappliance.com/products/ua98u9000hgxxp-samsung-98-crystal-uhd-4k-smart-tv",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ua98u9000hgxxp-samsung-98-crystal-uhd-4k-smart-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7668272038095",
+      "name": "LED-40V5C TCL 40`` GOOGLE QLED TV",
+      "model": "40V5C",
+      "brand": "TCL",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-WM",
+      "capacity": "40 inch",
+      "price": 15990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "TCL 40V5C. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "40 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7668272038095.jpg",
+        "alt": "LED-40V5C TCL 40`` GOOGLE QLED TV",
+        "source": "https://www.smappliance.com/products/led-40v5c-tcl-40-google-qled-tv",
+        "author": "TCL / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/led-40v5c-tcl-40-google-qled-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7904031965391",
+      "name": "43NU855BPSA LG 43`` NANO UHD 4K AI SMART TV",
+      "model": "43NU855BPSA",
+      "brand": "LG",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "43 inch",
+      "price": 21990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG 43NU855BPSA. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "43 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7904031965391.jpg",
+        "alt": "43NU855BPSA LG 43`` NANO UHD 4K AI SMART TV",
+        "source": "https://www.smappliance.com/products/43nu855bpsa-lg-43-nano-uhd-4k-ai-smart-tv",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/43nu855bpsa-lg-43-nano-uhd-4k-ai-smart-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947746836687",
+      "name": "K-55XR31PM2 SONY 55\" BRAVIA 3 II 4K HDR GOOGLE TV",
+      "model": "K-55XR31PM2",
+      "brand": "Sony",
+      "category": "Televisions",
+      "supplierId": "BRAND-SUP-SONY",
+      "capacity": "55 inch",
+      "price": 49990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Sony K-55XR31PM2. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "55 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947746836687.jpg",
+        "alt": "K-55XR31PM2 SONY 55\" BRAVIA 3 II 4K HDR GOOGLE TV",
+        "source": "https://www.smappliance.com/products/k-55xr31pm2-sony-55-bravia-3-ii-4k-hdr-google-tv",
+        "author": "Sony / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/k-55xr31pm2-sony-55-bravia-3-ii-4k-hdr-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7995710439631",
+      "name": "LED 55X79K SKYWORTH 55\" QD MINI LED 120HZ GOOGLE TV",
+      "model": "55X79K",
+      "brand": "Skyworth",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-SA",
+      "capacity": "55 inch",
+      "price": 40490,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Skyworth 55X79K. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "55 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7995710439631.jpg",
+        "alt": "LED 55X79K SKYWORTH 55\" QD MINI LED 120HZ GOOGLE TV",
+        "source": "https://www.smappliance.com/products/led-55x79k-skyworth-55-qd-mini-led-120hz-google-tv",
+        "author": "Skyworth / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/led-55x79k-skyworth-55-qd-mini-led-120hz-google-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7946865148111",
+      "name": "UA65M82HAGXXP SAMSUNG 65\" MINI LED 4K SMART TV",
+      "model": "UA65M82HAGXXP",
+      "brand": "Samsung",
+      "category": "Televisions",
+      "supplierId": "DEMO-SUP-TV",
+      "capacity": "65 inch",
+      "price": 50990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Samsung UA65M82HAGXXP. Television.",
+      "specs": {
+        "type": "Television",
+        "capacity": "65 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7946865148111.jpg",
+        "alt": "UA65M82HAGXXP SAMSUNG 65\" MINI LED 4K SMART TV",
+        "source": "https://www.smappliance.com/products/ua65m82hagxxp-samsung-65-mini-led-4k-smart-tv",
+        "author": "Samsung / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ua65m82hagxxp-samsung-65-mini-led-4k-smart-tv",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7934067081423",
+      "name": "AH20FSTINV26BLB AHAM W.DISP BOT.LOAD BLK INVERTER",
+      "model": "AH20FSTINV26BLB",
+      "brand": "American Home",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-AMERICAN-HOME",
+      "capacity": "Not recorded",
+      "price": 8995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "American Home AH20FSTINV26BLB. Water dispenser.",
+      "specs": {
+        "type": "Water dispenser",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7934067081423.jpg",
+        "alt": "AH20FSTINV26BLB AHAM W.DISP BOT.LOAD BLK INVERTER",
+        "source": "https://www.smappliance.com/products/ah20fstinv26blb-aham-w-disp-bot-load-blk-inverter",
+        "author": "American Home / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ah20fstinv26blb-aham-w-disp-bot-load-blk-inverter",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7982303707343",
+      "name": "LIFE 10S JISULIFE PH EDITION 5000MAH",
+      "model": "LIFE 10S",
+      "brand": "Jisulife",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-JISULIFE",
+      "capacity": "Not recorded",
+      "price": 1421,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Jisulife LIFE 10S. Fan.",
+      "specs": {
+        "type": "Fan",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7982303707343.jpg",
+        "alt": "LIFE 10S JISULIFE PH EDITION 5000MAH",
+        "source": "https://www.smappliance.com/products/life-10s-jisulife-ph-edition-5000mah",
+        "author": "Jisulife / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/life-10s-jisulife-ph-edition-5000mah",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7977295904975",
+      "name": "DD23GMWE1.APH LG 40L DEHUMIDIFIER",
+      "model": "DD23GMWE1.APH",
+      "brand": "LG",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "40L",
+      "price": 25193,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG DD23GMWE1.APH. Dehumidifier.",
+      "specs": {
+        "type": "Dehumidifier",
+        "capacity": "40L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7977295904975.jpg",
+        "alt": "DD23GMWE1.APH LG 40L DEHUMIDIFIER",
+        "source": "https://www.smappliance.com/products/dd23gmwe1-aph-lg-40l-dehumidifier",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/dd23gmwe1-aph-lg-40l-dehumidifier",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7853427130575",
+      "name": "IT-509 IMARFLEX 9L OVEN TOASTER",
+      "model": "IT-509",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-IMARFLEX",
+      "capacity": "9L",
+      "price": 2190,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Imarflex IT-509. Oven toaster.",
+      "specs": {
+        "type": "Oven toaster",
+        "capacity": "9L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7853427130575.jpg",
+        "alt": "IT-509 IMARFLEX 9L OVEN TOASTER",
+        "source": "https://www.smappliance.com/products/it-509-imarflex-9l-oven-toaster",
+        "author": "Imarflex / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/it-509-imarflex-9l-oven-toaster",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7843970875599",
+      "name": "WF-6083 ASAHI 16\" WALL FAN",
+      "model": "WF-6083",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "16 inch",
+      "price": 2395,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi WF-6083. Wall fan.",
+      "specs": {
+        "type": "Wall fan",
+        "capacity": "16 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7843970875599.jpg",
+        "alt": "WF-6083 ASAHI 16\" WALL FAN",
+        "source": "https://www.smappliance.com/products/wf-6083-asahi-16-wall-fan",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wf-6083-asahi-16-wall-fan",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7020319342799",
+      "name": "CTF-461R CAMEL TOWER FAN WHT",
+      "model": "CTF-461R",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "Not recorded",
+      "price": 2952,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Camel CTF-461R. Tower fan.",
+      "specs": {
+        "type": "Tower fan",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7020319342799.jpg",
+        "alt": "CTF-461R CAMEL TOWER FAN WHT",
+        "source": "https://www.smappliance.com/products/ctf-461r-camel-tower-fan-wht",
+        "author": "Camel / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ctf-461r-camel-tower-fan-wht",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7914902257871",
+      "name": "IME-28BL FUJIDENZO 28L INVERTER DIG MICROWAVE OVEN",
+      "model": "IME-28BL",
+      "brand": "Fujidenzo",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-FUJIDENZO",
+      "capacity": "28L",
+      "price": 5445,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Fujidenzo IME-28BL. Microwave.",
+      "specs": {
+        "type": "Microwave",
+        "capacity": "28L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7914902257871.jpg",
+        "alt": "IME-28BL FUJIDENZO 28L INVERTER DIG MICROWAVE OVEN",
+        "source": "https://www.smappliance.com/products/ime-28bl-fujidenzo-28l-inverter-dig-microwave-oven",
+        "author": "Fujidenzo / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ime-28bl-fujidenzo-28l-inverter-dig-microwave-oven",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7963779694799",
+      "name": "OT-102 ASAHI 10L PEBBLE OVEN TOASTER",
+      "model": "OT-102",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "10L",
+      "price": 1950,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi OT-102. Oven toaster.",
+      "specs": {
+        "type": "Oven toaster",
+        "capacity": "10L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7963779694799.jpg",
+        "alt": "OT-102 ASAHI 10L PEBBLE OVEN TOASTER",
+        "source": "https://www.smappliance.com/products/ot-102-asahi-10l-pebble-oven-toaster",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ot-102-asahi-10l-pebble-oven-toaster",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7963779399887",
+      "name": "EK-017 ASAHI 1.7L PEBBLE ELEC KETTLE",
+      "model": "EK-017",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "1.7L",
+      "price": 990,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi EK-017. Electric Kettle.",
+      "specs": {
+        "type": "Electric Kettle",
+        "capacity": "1.7L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7963779399887.jpg",
+        "alt": "EK-017 ASAHI 1.7L PEBBLE ELEC KETTLE",
+        "source": "https://www.smappliance.com/products/ek-017-asahi-1-7l-pebble-elec-kettle",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ek-017-asahi-1-7l-pebble-elec-kettle",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7963775992015",
+      "name": "RC-87 ASAHI 8CUPS PEBBLE RICE COOKER",
+      "model": "RC-87",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "8CUPS",
+      "price": 1400,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi RC-87. Rice Cooker.",
+      "specs": {
+        "type": "Rice Cooker",
+        "capacity": "8CUPS",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7963775992015.jpg",
+        "alt": "RC-87 ASAHI 8CUPS PEBBLE RICE COOKER",
+        "source": "https://www.smappliance.com/products/rc-87-asahi-8cups-pebble-rice-cooker",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rc-87-asahi-8cups-pebble-rice-cooker",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947781996751",
+      "name": "CK-1780GT CAMEL 1.7L DIG GLASS ELEC KETTLE",
+      "model": "CK-1780GT",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "1.7L",
+      "price": 1300,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Camel CK-1780GT. Electric Kettle.",
+      "specs": {
+        "type": "Electric Kettle",
+        "capacity": "1.7L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947781996751.jpg",
+        "alt": "CK-1780GT CAMEL 1.7L DIG GLASS ELEC KETTLE",
+        "source": "https://www.smappliance.com/products/ck-1780gt-camel-1-7l-dig-glass-elec-kettle",
+        "author": "Camel / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ck-1780gt-camel-1-7l-dig-glass-elec-kettle",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7568938303695",
+      "name": "P-HD2581-91/90 PHILIPS BREAD TOASTER",
+      "model": "P-HD2581-91/90",
+      "brand": "Philips",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-PHILIPS",
+      "capacity": "Not recorded",
+      "price": 2495,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Philips P-HD2581-91/90. Bread toaster.",
+      "specs": {
+        "type": "Bread toaster",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7568938303695.jpg",
+        "alt": "P-HD2581-91/90 PHILIPS BREAD TOASTER",
+        "source": "https://www.smappliance.com/products/p-hd2581-91-philips-bread-toaster",
+        "author": "Philips / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/p-hd2581-91-philips-bread-toaster",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7904618315983",
+      "name": "CI-280S ASAHI 3-IN-1 GARMENT STEAMER",
+      "model": "CI-280S",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "Not recorded",
+      "price": 1890,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi CI-280S. Garment steamer.",
+      "specs": {
+        "type": "Garment steamer",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7904618315983.png",
+        "alt": "CI-280S ASAHI 3-IN-1 GARMENT STEAMER",
+        "source": "https://www.smappliance.com/products/ci-280s-asahi-3-in-1-garment-steamer",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ci-280s-asahi-3-in-1-garment-steamer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7915069178063",
+      "name": "AMW-GINV26025BL AME HOME 25L DIG INV MICROWAVE",
+      "model": "AMW-GINV26025BL",
+      "brand": "American Home",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-AMERICAN-HOME",
+      "capacity": "25L",
+      "price": 4995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "American Home AMW-GINV26025BL. Microwave.",
+      "specs": {
+        "type": "Microwave",
+        "capacity": "25L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7915069178063.jpg",
+        "alt": "AMW-GINV26025BL AME HOME 25L DIG INV MICROWAVE",
+        "source": "https://www.smappliance.com/products/amw-ginv26025bl-ame-home-25l-dig-inv-microwave",
+        "author": "American Home / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/amw-ginv26025bl-ame-home-25l-dig-inv-microwave",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7012218142927",
+      "name": "ZE3708/ZE370865 TEFAL FRUTELIA PLUS JUICE EXTRACTOR",
+      "model": "ZE3708/ZE370865",
+      "brand": "Tefal",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-TEFAL",
+      "capacity": "Not recorded",
+      "price": 4556,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Tefal ZE3708/ZE370865. Juicer.",
+      "specs": {
+        "type": "Juicer",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7012218142927.jpg",
+        "alt": "ZE3708/ZE370865 TEFAL FRUTELIA PLUS JUICE EXTRACTOR",
+        "source": "https://www.smappliance.com/products/tf-ze3708-frutelia-plus-juice-extractor",
+        "author": "Tefal / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/tf-ze3708-frutelia-plus-juice-extractor",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7316204912847",
+      "name": "PK-15LGW 3D 1.5L GLASS ELECTRIC KETTLE",
+      "model": "PK-15LGW",
+      "brand": "3D",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-3D",
+      "capacity": "1.5L",
+      "price": 1150,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "3D PK-15LGW. Electric Kettle.",
+      "specs": {
+        "type": "Electric Kettle",
+        "capacity": "1.5L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7316204912847.jpg",
+        "alt": "PK-15LGW 3D 1.5L GLASS ELECTRIC KETTLE",
+        "source": "https://www.smappliance.com/products/pk-15lgw-3d-1-5l-glass-electric-kettle",
+        "author": "3D / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/pk-15lgw-3d-1-5l-glass-electric-kettle",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7258337411279",
+      "name": "WD-108 ASAHI BOTTOMLOAD W.DISP BLK",
+      "model": "WD-108",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "Not recorded",
+      "price": 10765,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi WD-108. Water dispenser.",
+      "specs": {
+        "type": "Water dispenser",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7258337411279.jpg",
+        "alt": "WD-108 ASAHI BOTTOMLOAD W.DISP BLK",
+        "source": "https://www.smappliance.com/products/wd-108-asahi-bottomload-w-disp-blk",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wd-108-asahi-bottomload-w-disp-blk",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7568945545423",
+      "name": "MS2032GAS LG 20L DIG MICROWAVE OVEN",
+      "model": "MS2032GAS",
+      "brand": "LG",
+      "category": "Small Appliances",
+      "supplierId": "DEMO-SUP-AC",
+      "capacity": "20L",
+      "price": 4995,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "LG MS2032GAS. Microwave.",
+      "specs": {
+        "type": "Microwave",
+        "capacity": "20L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7568945545423.jpg",
+        "alt": "MS2032GAS LG 20L DIG MICROWAVE OVEN",
+        "source": "https://www.smappliance.com/products/ms2032gas-lg-20l-dig-microwave-oven",
+        "author": "LG / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ms2032gas-lg-20l-dig-microwave-oven",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7844813897935",
+      "name": "IRJ-65T IMARFLEX 0.6L WHITE PORTABLE COOKER & WARMER",
+      "model": "IRJ-65T",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-IMARFLEX",
+      "capacity": "0.6L",
+      "price": 1490,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Imarflex IRJ-65T. Rice Cooker.",
+      "specs": {
+        "type": "Rice Cooker",
+        "capacity": "0.6L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7844813897935.jpg",
+        "alt": "IRJ-65T IMARFLEX 0.6L WHITE PORTABLE COOKER & WARMER",
+        "source": "https://www.smappliance.com/products/irj-65t-imarflex-0-6l-white-portable-cooker-warmer",
+        "author": "Imarflex / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/irj-65t-imarflex-0-6l-white-portable-cooker-warmer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7660628902095",
+      "name": "IAF-790DW IMARFLEX 9L DIGITAL AIR FRYER",
+      "model": "IAF-790DW",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-IMARFLEX",
+      "capacity": "9L",
+      "price": 6140,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Imarflex IAF-790DW. Air Fryer.",
+      "specs": {
+        "type": "Air Fryer",
+        "capacity": "9L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7660628902095.jpg",
+        "alt": "IAF-790DW IMARFLEX 9L DIGITAL AIR FRYER",
+        "source": "https://www.smappliance.com/products/iaf-790dw-imarflex-9l-digital-air-fryer",
+        "author": "Imarflex / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/iaf-790dw-imarflex-9l-digital-air-fryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7904635125967",
+      "name": "WM-E6001RC CAMEL 60L BLK ELEC OVEN",
+      "model": "WM-E6001RC",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "60L",
+      "price": 6700,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Camel WM-E6001RC. Electric Oven.",
+      "specs": {
+        "type": "Electric Oven",
+        "capacity": "60L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7904635125967.jpg",
+        "alt": "WM-E6001RC CAMEL 60L BLK ELEC OVEN",
+        "source": "https://www.smappliance.com/products/wm-e6001rc-camel-60l-blk-elec-oven",
+        "author": "Camel / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/wm-e6001rc-camel-60l-blk-elec-oven",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7558752731343",
+      "name": "KO261866 TEFAL 1L SAFE'TEA KETTLE",
+      "model": "KO261866",
+      "brand": "Tefal",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-TEFAL",
+      "capacity": "1L",
+      "price": 3036,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Tefal KO261866. Kettle.",
+      "specs": {
+        "type": "Kettle",
+        "capacity": "1L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7558752731343.jpg",
+        "alt": "KO261866 TEFAL 1L SAFE'TEA KETTLE",
+        "source": "https://www.smappliance.com/products/ko261866-tefal-1l-safetea-kettle",
+        "author": "Tefal / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ko261866-tefal-1l-safetea-kettle",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7568937812175",
+      "name": "P-NA231-00 PHILIPS 6.2L BLK DIGITAL AIR FRYER",
+      "model": "P-NA231-00",
+      "brand": "Philips",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-PHILIPS",
+      "capacity": "6.2L",
+      "price": 5996,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Philips P-NA231-00. Air Fryer.",
+      "specs": {
+        "type": "Air Fryer",
+        "capacity": "6.2L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7568937812175.jpg",
+        "alt": "P-NA231-00 PHILIPS 6.2L BLK DIGITAL AIR FRYER",
+        "source": "https://www.smappliance.com/products/p-na231-00-philips-6-2l-blk-digital-air-fryer",
+        "author": "Philips / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/p-na231-00-philips-6-2l-blk-digital-air-fryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947776688335",
+      "name": "CBL-1140G CAMEL 1.5L GLASS BLENDER",
+      "model": "CBL-1140G",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "1.5L",
+      "price": 1750,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Camel CBL-1140G. Blender.",
+      "specs": {
+        "type": "Blender",
+        "capacity": "1.5L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947776688335.jpg",
+        "alt": "CBL-1140G CAMEL 1.5L GLASS BLENDER",
+        "source": "https://www.smappliance.com/products/cbl-1140g-camel-1-5l-glass-blender",
+        "author": "Camel / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/cbl-1140g-camel-1-5l-glass-blender",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947775803599",
+      "name": "CAF-651D CAMEL 6.5L DIG AIR FRYER",
+      "model": "CAF-651D",
+      "brand": "Camel",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-CAMEL",
+      "capacity": "6.5L",
+      "price": 3780,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Camel CAF-651D. Air Fryer.",
+      "specs": {
+        "type": "Air Fryer",
+        "capacity": "6.5L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947775803599.jpg",
+        "alt": "CAF-651D CAMEL 6.5L DIG AIR FRYER",
+        "source": "https://www.smappliance.com/products/caf-651d-camel-6-5l-dig-air-fryer",
+        "author": "Camel / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/caf-651d-camel-6-5l-dig-air-fryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7947013685455",
+      "name": "SF-45NA 3D NOVA AIRE SF 18\"",
+      "model": "SF-45NA",
+      "brand": "3D",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-3D",
+      "capacity": "18 inch",
+      "price": 3195,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "3D SF-45NA. Fan.",
+      "specs": {
+        "type": "Fan",
+        "capacity": "18 inch",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7947013685455.jpg",
+        "alt": "SF-45NA 3D NOVA AIRE SF 18\"",
+        "source": "https://www.smappliance.com/products/sf-45na-3d-nova-aire-sf-18",
+        "author": "3D / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/sf-45na-3d-nova-aire-sf-18",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7920846995663",
+      "name": "BL-818 ASAHI 1.5L WHT GLASS BLENDER",
+      "model": "BL-818",
+      "brand": "Asahi",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-ASAHI",
+      "capacity": "1.5L",
+      "price": 2240,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Asahi BL-818. Blender.",
+      "specs": {
+        "type": "Blender",
+        "capacity": "1.5L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7920846995663.jpg",
+        "alt": "BL-818 ASAHI 1.5L WHT GLASS BLENDER",
+        "source": "https://www.smappliance.com/products/bl-818-asahi-1-5l-wht-glass-blender",
+        "author": "Asahi / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/bl-818-asahi-1-5l-wht-glass-blender",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7163767816399",
+      "name": "IB-635G IMARFLEX 1.5L MULTI-BLENDER GLASS JAR",
+      "model": "IB-635G",
+      "brand": "Imarflex",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-IMARFLEX",
+      "capacity": "1.5L",
+      "price": 2090,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Imarflex IB-635G. Blender.",
+      "specs": {
+        "type": "Blender",
+        "capacity": "1.5L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7163767816399.jpg",
+        "alt": "IB-635G IMARFLEX 1.5L MULTI-BLENDER GLASS JAR",
+        "source": "https://www.smappliance.com/products/ib-635g-imarflex-1-5l-multi-blender-glass-jar",
+        "author": "Imarflex / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ib-635g-imarflex-1-5l-multi-blender-glass-jar",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7943472939215",
+      "name": "RK5354Y1 TEFAL POP 4 CUPS EUCALYPTUS RICE COOKER",
+      "model": "RK5354Y1",
+      "brand": "Tefal",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-TEFAL",
+      "capacity": "4 CUPS",
+      "price": 5596,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Tefal RK5354Y1. Rice Cooker.",
+      "specs": {
+        "type": "Rice Cooker",
+        "capacity": "4 CUPS",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7943472939215.jpg",
+        "alt": "RK5354Y1 TEFAL POP 4 CUPS EUCALYPTUS RICE COOKER",
+        "source": "https://www.smappliance.com/products/rk5354y1-tefal-pop-4-cups-eucalyptus-rice-cooker",
+        "author": "Tefal / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/rk5354y1-tefal-pop-4-cups-eucalyptus-rice-cooker",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7943311098063",
+      "name": "EY130840 TEFAL EASY FRY HEALTHY AIR FRYER",
+      "model": "EY130840",
+      "brand": "Tefal",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-TEFAL",
+      "capacity": "Not recorded",
+      "price": 5596,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Tefal EY130840. Air Fryer and Oven.",
+      "specs": {
+        "type": "Air Fryer and Oven",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7943311098063.jpg",
+        "alt": "EY130840 TEFAL EASY FRY HEALTHY AIR FRYER",
+        "source": "https://www.smappliance.com/products/ey130840-tefal-easy-fry-healthy-air-fryer",
+        "author": "Tefal / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/ey130840-tefal-easy-fry-healthy-air-fryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7943164952783",
+      "name": "HV1841G0 TEFAL INSTANT DRY POWER HAIR DRYER",
+      "model": "HV1841G0",
+      "brand": "Tefal",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-TEFAL",
+      "capacity": "Not recorded",
+      "price": 3036,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "Tefal HV1841G0. Hair Dryer.",
+      "specs": {
+        "type": "Hair Dryer",
+        "capacity": "Not recorded",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7943164952783.jpg",
+        "alt": "HV1841G0 TEFAL INSTANT DRY POWER HAIR DRYER",
+        "source": "https://www.smappliance.com/products/hv1841g0-tefal-instant-dry-power-hair-dryer",
+        "author": "Tefal / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/hv1841g0-tefal-instant-dry-power-hair-dryer",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    },
+    {
+      "id": "CATALOG-SM-7935639388367",
+      "name": "AEO-DGON2623LB AME HOME 23L BLK DIG ELEC OVEN",
+      "model": "AEO-DGON2623LB",
+      "brand": "American Home",
+      "category": "Small Appliances",
+      "supplierId": "BRAND-SUP-AMERICAN-HOME",
+      "capacity": "23L",
+      "price": 4695,
+      "cost": 0,
+      "reorder": 0,
+      "active": true,
+      "warranty": 0,
+      "featured": false,
+      "description": "American Home AEO-DGON2623LB. Electric Oven.",
+      "specs": {
+        "type": "Electric Oven",
+        "capacity": "23L",
+        "demo": false
+      },
+      "photo": {
+        "src": "/products/catalog/expanded/7935639388367.jpg",
+        "alt": "AEO-DGON2623LB AME HOME 23L BLK DIG ELEC OVEN",
+        "source": "https://www.smappliance.com/products/aeo-dgon2623lb-ame-home-23l-blk-dig-elec-oven",
+        "author": "American Home / SM Appliance",
+        "representative": false,
+        "license": "Copyright retained by owner; no reuse license asserted",
+        "licenseUrl": "https://www.smappliance.com/products/aeo-dgon2623lb-ame-home-23l-blk-dig-elec-oven",
+        "changes": "Matching retailer listing image; unmodified."
+      }
+    }
+  ]
+}
