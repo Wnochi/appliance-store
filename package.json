@@ -5,15 +5,20 @@
   "type": "module",
   "packageManager": "pnpm@11.25.0",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview --host 127.0.0.1",
-    "test": "node --experimental-strip-types --test src/domain.test.ts"
+    "dev": "vite --configLoader runner --host 127.0.0.1",
+    "build": "tsc -b && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test src/shared/domain/domain.test.ts src/shared/domain/customer-domain.test.ts src/features/admin/admin-auth.test.ts src/shared/ui/interaction.test.ts src/features/storefront/shopping.test.ts server/api.test.ts server/production.test.ts server/superadmin-sso.test.ts server/operations.test.ts src/features/reporting/reporting.test.ts scripts/history-import.test.ts scripts/catalog-expansion.test.ts scripts/add-catalog-stock.test.ts server/concurrency.test.ts src/shared/domain/stock.test.ts",
+    "start": "node server/start.ts",
+    "rehearse": "node scripts/local-preview.ts",
+    "inspect:history": "node scripts/inspect-history.ts",
+    "catalog:prepare": "node scripts/prepare-catalog-expansion.mjs",
+    "catalog:check": "node scripts/import-catalog-expansion.ts"
   },
   "dependencies": {
+    "lucide-react": "^0.468.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "lucide-react": "^0.468.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
@@ -21,6 +26,10 @@
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "~5.9.3",
-    "vite": "^7.2.2"
+    "vite": "^7.2.2",
+    "wrangler": "^4.166.0"
+  },
+  "engines": {
+    "node": "24.x"
   }
 }
