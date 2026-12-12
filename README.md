@@ -1,10 +1,6 @@
 # SZKC Appliance Branch Dashboard and Storefront
 
-For dedicated admin setup and credential recovery, see [Account management](ACCOUNT-MANAGEMENT.md).
-
-New to the codebase? Start with the [Project guide](PROJECT-GUIDE.md) for architecture, request flows, business rules, and a task-by-task source map.
-
-React and TypeScript storefront and staff workspace for the SZKC appliance branch. For the school project, use [Cloudflare Workers Free](CLOUDFLARE.md) with the existing Supabase relational store. The [Node deployment guide](DEPLOYMENT.md) documents the alternate server and Supabase backup and recovery.
+React and TypeScript storefront and staff workspace for the SZKC appliance branch, using Cloudflare Workers and Supabase.
 
 The prepared [100-product catalog update](demo-catalog/expansion/README.md) retains the existing 20 products, adds 80 at zero stock, and maps products to 20 brand-named suppliers. Its [visual review](demo-catalog/expansion/review.html), source snapshot, bundled photos and offline validation are ready; no hosted import or deployment has been performed for this update.
 
