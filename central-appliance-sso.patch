@@ -1,0 +1,66 @@
+diff --git a/app/api/v1/auth/login/route.ts b/app/api/v1/auth/login/route.ts
+--- a/app/api/v1/auth/login/route.ts
++++ b/app/api/v1/auth/login/route.ts
+@@ -43,13 +43,19 @@
+         { status: 400 },
+       );
++    const applianceSsoId = process.env.APPLIANCE_SSO_SUPERADMIN_ID?.trim();
++    const openApplianceDashboard = user.status === "verified" &&
++      user.dept === "super" &&
++      Boolean(applianceSsoId) &&
++      String(user._id) === applianceSsoId;
+     const response = NextResponse.json(
+       {
+         success: true,
+         message: "Logged in successfully",
+-        redirect:
+-          user.dept in DEPT_HOME
+-            ? DEPT_HOME[user.dept as keyof typeof DEPT_HOME]
+-            : "/",
++        redirect: openApplianceDashboard
++          ? "/appliances/sso"
++          : user.dept in DEPT_HOME
++            ? DEPT_HOME[user.dept as keyof typeof DEPT_HOME]
++            : "/",
+       },
+       { status: 200 },
+     );
+diff --git a/app/appliances/sso/route.ts b/app/appliances/sso/route.ts
+new file mode 100644
+--- /dev/null
++++ b/app/appliances/sso/route.ts
+@@ -0,0 +1,34 @@
++import { getAdmin } from "@/lib/auth";
++import { SignJWT } from "jose";
++import { NextRequest, NextResponse } from "next/server";
++
++export async function GET(req: NextRequest) {
++  const admin = await getAdmin(req);
++  const accountId = process.env.APPLIANCE_SSO_SUPERADMIN_ID?.trim();
++  if (!admin || admin.dept !== "super" || !accountId || String(admin._id) !== accountId) {
++    return new NextResponse("Appliance Manager access is unavailable.", { status: 403 });
++  }
++
++  const secret = new TextEncoder().encode(process.env.APPLIANCE_SSO_SECRET ?? "");
++  const origin = process.env.APPLIANCE_SSO_ORIGIN ?? "";
++  const target = URL.canParse(origin) ? new URL(origin) : null;
++  if (!target || target.protocol !== "https:" || target.origin !== origin || secret.length < 32) {
++    return new NextResponse("Appliance sign-in is unavailable.", { status: 503 });
++  }
++
++  const token = await new SignJWT({ dept: "super" })
++    .setProtectedHeader({ alg: "HS256" })
++    .setSubject(accountId)
++    .setIssuer("szkc-portal")
++    .setAudience("szkc-appliance")
++    .setIssuedAt()
++    .setExpirationTime("60s")
++    .setJti(crypto.randomUUID())
++    .sign(secret);
++  target.pathname = "/api/sso";
++  target.searchParams.set("token", token);
++  const response = NextResponse.redirect(target, 303);
++  response.headers.set("Cache-Control", "no-store");
++  response.headers.set("Referrer-Policy", "no-referrer");
++  return response;
++}

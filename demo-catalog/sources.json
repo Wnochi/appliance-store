@@ -1,0 +1,222 @@
+[
+  {
+    "model": "HSN/U09ISA",
+    "brand": "LG",
+    "name": "LG 1 HP Dual Inverter Split-Type Air Conditioner",
+    "source": "https://www.smappliance.com/products/hsn-u09isa-lg-1hp-inv-split-ac",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/HS-09ISA_LeftSIde_LowPerspectiveFRONT-CLOSED.jpg?v=1770797885",
+    "referencePricePHP": 21995,
+    "samplePricePHP": 22000,
+    "sampleCostPHP": 16720,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "CW-U1221VPH",
+    "brand": "Panasonic",
+    "name": "Panasonic 1.5 HP Inverter Window Air Conditioner",
+    "source": "https://www.smappliance.com/products/cw-u1221vph-panasonic-1-5hp-inv-wnd-std-ac",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/CW-U1221VPH.jpg?v=1652933355",
+    "referencePricePHP": 36772,
+    "samplePricePHP": 36770,
+    "sampleCostPHP": 27950,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "TAC-18CWI/UJE2",
+    "brand": "TCL",
+    "name": "TCL 2 HP Inverter Window Air Conditioner",
+    "source": "https://www.smappliance.com/products/tac-18cwi-uje2-tcl-2hp-iot-wndw-inv-ac-full-dc",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10177764_878a1435-aa37-41eb-8855-3ad8f277b6b7.jpg?v=1755854164",
+    "referencePricePHP": 33995,
+    "samplePricePHP": 34000,
+    "sampleCostPHP": 25840,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "TAC-25CSD/KEI2",
+    "brand": "TCL",
+    "name": "TCL 2.5 HP AI Inverter Split-Type Air Conditioner",
+    "source": "https://www.smappliance.com/products/tac-25csd-kei2-tcl-2-5hp-ai-split-inv-ac-full-dc",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/1017770-74-front_3c4005b6-be46-4f70-a481-26e410f22332.jpg?v=1756354466",
+    "referencePricePHP": 36995,
+    "samplePricePHP": 37000,
+    "sampleCostPHP": 28120,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "RVT-B093MC",
+    "brand": "LG",
+    "name": "LG 9.3 cu. ft. Top-Mount Inverter Refrigerator",
+    "source": "https://www.smappliance.com/products/rvt-b093mc-9-3cuft-lg-tmnf-inv-ref",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/VT11CK_Di_GN-B242PQSK_LT09S2000B_WB_Front.jpg?v=1794281198",
+    "referencePricePHP": 21750,
+    "samplePricePHP": 21750,
+    "sampleCostPHP": 16530,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "NR-XZ590HGKP",
+    "brand": "Panasonic",
+    "name": "Panasonic 18.3 cu. ft. French-Door Inverter Refrigerator",
+    "source": "https://www.smappliance.com/products/nr-xz590hgkp-18-3cuft-panasonic-french-door-inv-ref",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10180164NR-XZ590HGKPFront.jpg?v=1794284807",
+    "referencePricePHP": 58695,
+    "samplePricePHP": 58700,
+    "sampleCostPHP": 44610,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "RS70F65QNWTC",
+    "brand": "Samsung",
+    "name": "Samsung 22.8 cu. ft. Side-by-Side Inverter Refrigerator",
+    "source": "https://www.smappliance.com/products/rs70f65qnwtc-22-8cuft-samsung-sbs-inv-ref",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10177694Front.jpg?v=1755573449",
+    "referencePricePHP": 66350,
+    "samplePricePHP": 66350,
+    "sampleCostPHP": 50430,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "RF65DB90B022TC",
+    "brand": "Samsung",
+    "name": "Samsung 24 cu. ft. Bespoke French-Door Refrigerator",
+    "source": "https://www.smappliance.com/products/rf65db90b022tc-24cuft-samsung-bespoke-french-door",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10176312.jpg?v=1748504990",
+    "referencePricePHP": 89995,
+    "samplePricePHP": 90000,
+    "sampleCostPHP": 68400,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "FV1208S4W",
+    "brand": "LG",
+    "name": "LG 8 kg Front-Load AI Inverter Washing Machine",
+    "source": "https://www.smappliance.com/products/fv1208s4w-lg-8kg-frontload-inv-ai-washer",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/1_Vivace_V500_8kg_White_F2V5PYP0WE_FV1208S4W_PH_Front_slim.jpg?v=1717131770",
+    "referencePricePHP": 24995,
+    "samplePricePHP": 25000,
+    "sampleCostPHP": 19000,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "T2185VBTB",
+    "brand": "LG",
+    "name": "LG 8.5 kg Top-Load Smart Inverter Washing Machine",
+    "source": "https://www.smappliance.com/products/t2185vbtb-lg-8-5kg-topload-smart-inv-wm",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10177880T2185VBTB_Front.jpg?v=1757563606",
+    "referencePricePHP": 14495,
+    "samplePricePHP": 14500,
+    "sampleCostPHP": 11020,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "TWA120-P430DW",
+    "brand": "TCL",
+    "name": "TCL 12 kg Inverter Top-Load Washing Machine",
+    "source": "https://www.smappliance.com/products/twa120-p430dw-tcl-12kg-inv-topload-wm",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179610TWA120-P430DW-Front.jpg?v=1794468942",
+    "referencePricePHP": 21995,
+    "samplePricePHP": 22000,
+    "sampleCostPHP": 16720,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "NA-S24DW1BPH",
+    "brand": "Panasonic",
+    "name": "Panasonic 12/7 kg Inverter Washer Dryer",
+    "source": "https://www.smappliance.com/products/na-s24dw1bph-panasonic-12-7kg-combi-inv-wm",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10180466NA-S24DW1BPHSide.jpg?v=1794458566",
+    "referencePricePHP": 50995,
+    "samplePricePHP": 51000,
+    "sampleCostPHP": 38760,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "LS32H5000FGXXP",
+    "brand": "Samsung",
+    "name": "Samsung 32-inch HD Smart TV",
+    "source": "https://www.smappliance.com/products/ls32h5000fgxxp-samsung-32-hd-smart-tv-60hz",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_33cb707f-ab21-46c9-ab1b-4f05441ce982.jpg?v=1785913161",
+    "referencePricePHP": 10990,
+    "samplePricePHP": 10990,
+    "sampleCostPHP": 8350,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "43QF72K",
+    "brand": "Skyworth",
+    "name": "Skyworth 43-inch QLED Google TV",
+    "source": "https://www.smappliance.com/products/led-43qf72k-skyworth-43-qled-google-tv",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/FRONT_85b771a5-4bee-4961-ba3f-9feb62a0cf03.jpg?v=1789618722",
+    "referencePricePHP": 16990,
+    "samplePricePHP": 16990,
+    "sampleCostPHP": 12910,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "50Q72K",
+    "brand": "Skyworth",
+    "name": "Skyworth 50-inch 4K QLED Google TV",
+    "source": "https://www.smappliance.com/products/led-50q72k-skyworth-50-4k-qled-google-tv",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/FRONT_8d2dfad2-057a-48d3-a214-cc70cabb2807.jpg?v=1795150211",
+    "referencePricePHP": 26990,
+    "samplePricePHP": 26990,
+    "sampleCostPHP": 20510,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "UA55M70HAGXXP",
+    "brand": "Samsung",
+    "name": "Samsung 55-inch Mini LED 4K Smart TV",
+    "source": "https://www.smappliance.com/products/ua55m70hagxxp-samsung-55-miniled-4k-smart-tv",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_24345708-e9f0-4926-a810-6028edc5410a.jpg?v=1784536887",
+    "referencePricePHP": 27990,
+    "samplePricePHP": 27990,
+    "sampleCostPHP": 21270,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "SK-701G",
+    "brand": "Camel",
+    "name": "Camel 1.8 L Rice Cooker",
+    "source": "https://www.smappliance.com/products/sk-701g-camel-1-8l-silver-rice-cooker",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179302.jpg?v=1784619490",
+    "referencePricePHP": 1100,
+    "samplePricePHP": 1100,
+    "sampleCostPHP": 840,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "MS2595DIS",
+    "brand": "LG",
+    "name": "LG 25 L Smart Inverter Microwave Oven",
+    "source": "https://www.smappliance.com/products/ms2595dis-lg-25l-smart-inverter-microwave-oven",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/01_NeoChef_Black_MS2595DIS_PH_Front.jpg?v=1704964455",
+    "referencePricePHP": 6895,
+    "samplePricePHP": 6900,
+    "sampleCostPHP": 5240,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "KF754-70W",
+    "brand": "Acerpure",
+    "name": "Acerpure Chef 5.5 L Air Fryer",
+    "source": "https://www.smappliance.com/products/kf754-70w-acerpure-chef-5-5l-wht-2-in-1-air-fryer",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/KF1White3.jpg?v=1740469329",
+    "referencePricePHP": 2798,
+    "samplePricePHP": 2800,
+    "sampleCostPHP": 2130,
+    "retrievedOn": "2026-11-22"
+  },
+  {
+    "model": "IDX-3210C",
+    "brand": "Imarflex",
+    "name": "Imarflex Two-Burner Induction Cooker",
+    "source": "https://www.smappliance.com/products/idx-3210c-imarflex-2-burner-in",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/10170047.jpg?v=1620835207",
+    "referencePricePHP": 7490,
+    "samplePricePHP": 7490,
+    "sampleCostPHP": 5690,
+    "retrievedOn": "2026-11-22"
+  }
+]

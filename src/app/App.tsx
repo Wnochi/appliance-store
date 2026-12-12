@@ -9,6 +9,7 @@ import { DATABASE_KEY } from '../shared/domain/demo-storage';
 import { safeAdminReturn } from '../features/admin/admin-auth';
 import { AsyncView } from '../shared/ui/LoadingUI';
 
+const Accounts = lazy(() => import('../features/admin/Accounts'));
 const Activity = lazy(() => import('../features/admin/Activity').then(module => ({ default: module.Activity })));
 const Dashboard = lazy(() => import('../features/admin/Dashboard').then(module => ({ default: module.Dashboard })));
 const Operations = lazy(() => import('../features/admin/Operations').then(module => ({ default: module.Operations })));
@@ -26,6 +27,7 @@ const navigation = [
   { page: 'suppliers', label: 'Suppliers', icon: Users, child: true },
   { page: 'returns', label: 'Returns & Warranties', icon: RotateCcw },
   { page: 'reports', label: 'Reports', icon: ChartNoAxesCombined },
+  { page: 'accounts', label: 'Accounts', icon: Users },
   { page: 'activity', label: 'Activity', icon: Database },
 ];
 
@@ -64,7 +66,7 @@ export default function App() {
     <aside className={`sidebar ${menu ? 'sidebar-open' : ''}`}>
       <a className="sidebar-brand" href="#admin/dashboard"><span className="brand-mark">SC</span><span><strong>SZKC</strong><small>Appliance Shop</small></span></a>
       <div className="nav-label">MAIN MENU</div>
-      <nav aria-label="Main navigation">{navigation.map(({ page: target, label, icon: Icon, child, expand }) => {
+      <nav aria-label="Main navigation">{navigation.filter(item => item.page !== 'accounts' || session.manageAccounts).map(({ page: target, label, icon: Icon, child, expand }) => {
         if (target === 'activity' && session.role !== 'manager') return null;
         if ((target === 'customers' && !salesExpanded) || (target === 'suppliers' && !purchaseExpanded)) return null;
         return <div className={`nav-row ${child ? 'nav-child' : ''}`} key={target}>
@@ -79,8 +81,8 @@ export default function App() {
       <button className="icon-button mobile-only" aria-label="Open navigation" onClick={() => setMenu(!menu)}><Menu size={21} /></button>
       <div className="header-title"><a href="#admin/dashboard">SZKC</a><h1>{title}</h1></div>
       {page === 'dashboard' && <div className="quick-actions"><a href="#admin/orders?new=1" className="button primary"><ShoppingCart size={15} />New sale</a><a href="#admin/products?new=1" className="button secondary"><Package size={15} />Add product</a><a href="#admin/purchasing?new=1" className="button secondary"><Truck size={15} />Create purchase order</a></div>}
-      <div className="header-right"><a className="button secondary small-button" href="#shop">Storefront</a><button className="icon-button notification-button" aria-label={`${pending} items need attention`} onClick={() => setNotifications(true)}><Bell size={17} /><i>{pending}</i></button><button className="header-user" onClick={() => setConnection(true)}>Shop Admin</button></div>
-    </header><main id="main" tabIndex={-1} className="admin-main" key={page}><AsyncView view={page === 'dashboard' ? 'dashboard' : 'records'} resetKey={page} focusId="main">{page === 'dashboard' ? <Dashboard /> : page === 'reports' ? <Reports /> : page === 'activity' ? <Activity /> : navigation.some(n => n.page === page) ? <Operations page={page} route={route} /> : <div className="empty"><h2>Page not found</h2><a href="#admin/dashboard">Return to dashboard</a></div>}</AsyncView><footer className="app-footer"><span>SZKC Appliance Shop · Appliance branch</span><button onClick={() => setConnection(true)}><span className="demo-dot" />Branch details</button></footer></main></div>
+      <div className="header-right"><a className="button secondary small-button" href="#shop">Storefront</a><button className="icon-button notification-button" aria-label={`${pending} items need attention`} onClick={() => setNotifications(true)}><Bell size={17} />{pending > 0 && <i>{pending}</i>}</button><button className="header-user" onClick={() => setConnection(true)}>Shop Admin</button></div>
+    </header><main id="main" tabIndex={-1} className="admin-main" key={page}><AsyncView view={page === 'dashboard' ? 'dashboard' : 'records'} resetKey={page} focusId="main">{page === 'dashboard' ? <Dashboard /> : page === 'reports' ? <Reports /> : page === 'activity' ? <Activity /> : page === 'accounts' ? (session.manageAccounts ? <Accounts /> : <div className="empty" role="alert">Account management requires the main admin.</div>) : navigation.some(n => n.page === page) ? <Operations page={page} route={route} /> : <div className="empty"><h2>Page not found</h2><a href="#admin/dashboard">Return to dashboard</a></div>}</AsyncView><footer className="app-footer"><span>SZKC Appliance Shop · Appliance branch</span><button onClick={() => setConnection(true)}><span className="demo-dot" />Branch details</button></footer></main></div>
     {persistenceError && <div className="storage-warning" role="alert">{persistenceError}</div>}
     {notice && <div className={`toast ${notice.error ? 'toast-error' : ''}`} role={notice.error ? 'alert' : 'status'}>{notice.error ? <CircleHelp size={20} /> : <Check size={20} />}<span>{notice.message}</span><button aria-label="Dismiss message" onClick={clearNotice}><X size={16} /></button></div>}
     {connection && <Modal title="Appliance branch workspace" close={() => setConnection(false)}><div className="connection-card"><Database size={27} /><div><strong>SZKC-APPLIANCE</strong><p>Your appliance branch workspace.</p></div></div><p className="muted">Signed in as {session.name} ({session.role}). Records are saved through the store server. Central integration is awaiting an agreed interface.</p><div className="detail-grid"><div><small>History</small><strong>Nov 2023–Oct 2026</strong></div><div><small>Business date</small><strong>November 17, 2026</strong></div><div><small>Transactions</small><strong>{db.orders.length.toLocaleString()} sales orders</strong></div><div><small>Central connection</small><strong>Awaiting shared database or API</strong></div></div>{session.role === 'manager' && <><a className="button primary" href="/api/branch-export" download>Export appliance branch JSON</a><button className="button secondary" onClick={() => {

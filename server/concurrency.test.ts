@@ -20,7 +20,7 @@ test('competing checkouts reserve the final unit once and request retries do not
   };
   try {
     const manager = client(); await manager('workspace');
-    assert.equal((await manager('sign-in', { audience: 'staff', email: 'admin@gmail.com', password: 'admin123!' })).status, 200);
+    assert.equal((await manager('sign-in', { audience: 'staff', email: 'appliance@szkc.test', password: 'Test1234!' })).status, 200);
     const initial = (await manager('workspace')).data.staff;
     const product = initial.products[0];
     const adjustment = 1 - available(initial, product.id);

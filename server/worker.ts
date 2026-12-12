@@ -4,6 +4,7 @@ import { handleAsNodeRequest } from 'cloudflare:node';
 import { supabaseStore } from './branch-store.ts';
 import { createApi, digest, hostedApiOptions, newToken, sessionLifetime, staffAccounts } from './http-api.ts';
 import { verifySuperadminHandoff } from './superadmin-sso.ts';
+import { sessionKey } from './account-management.ts';
 import { writePaused } from './write-policy.ts';
 
 type Statement = {
@@ -54,6 +55,8 @@ async function redeemSuperadminHandoff(request: Request, env: Env, url: URL) {
   }
   const hosted = workerApiOptions(env);
   const manager = staffAccounts(hosted).find(account => account.role === 'manager')!;
+  const managerKey = sessionKey(await productionBranch(env).read(), 'staff', manager.email);
+  if (!managerKey) return new Response('Account unavailable.', { status: 403, headers: securityHeaders });
   const session = newToken();
   const auth = env.AUTH_DB;
   const replayKey = digest('superadmin-sso:' + handoff.id);
@@ -64,7 +67,7 @@ async function redeemSuperadminHandoff(request: Request, env: Env, url: URL) {
       auth.prepare('INSERT INTO auth_sessions (token, account, scope, expires) VALUES (?, CASE WHEN ? > unixepoch() * 1000 THEN ? END, ?, ?)')
         .bind(replayKey, handoff.expires, accountId, 'superadmin-sso', handoff.expires),
       auth.prepare('INSERT INTO auth_sessions (token, account, scope, expires) VALUES (?, ?, ?, ?)')
-        .bind(digest(session), manager.email, staffSessionScope(hosted.passwords), now + sessionLifetime * 1000),
+        .bind(digest(session), managerKey, staffSessionScope(hosted.passwords), now + sessionLifetime * 1000),
     ]);
   } catch (error) {
     const used = await auth.prepare('SELECT token FROM auth_sessions WHERE token = ? AND scope = ?')

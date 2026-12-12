@@ -1,4 +1,4 @@
-const pages = new Set(['dashboard', 'products', 'inventory', 'orders', 'customers', 'payments', 'purchasing', 'suppliers', 'returns', 'reports', 'activity']);
+const pages = new Set(['dashboard', 'products', 'inventory', 'orders', 'customers', 'payments', 'purchasing', 'suppliers', 'returns', 'reports', 'activity', 'accounts']);
 
 export function safeAdminReturn(value: string | null): string {
   if (!value) return 'admin/dashboard';

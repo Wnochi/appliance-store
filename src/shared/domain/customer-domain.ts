@@ -45,3 +45,4 @@ export function checkoutCustomer(db: Database, session: Session, cart: CartItem[
   const id = next.orders.at(-1)!.id;
   return { db: next, orderId: id };
 }
+

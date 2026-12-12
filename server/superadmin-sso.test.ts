@@ -6,7 +6,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { test } from 'node:test';
 import { digest } from './http-api.ts';
 
-test('Worker issues a Manager session only for a fresh, authorized central handoff', async () => {
+test('Worker issues a Manager session only for a fresh, authorized central handoff', async t => {
   // The SSO endpoint executes in the Worker before the Cloudflare Node bridge.
   const hooks = registerHooks({
     resolve(specifier, context, nextResolve) {
@@ -19,13 +19,17 @@ test('Worker issues a Manager session only for a fresh, authorized central hando
   const db = new DatabaseSync(':memory:');
   try {
     db.exec(readFileSync(new URL('../cloudflare/migrations/0001_auth_sessions.sql', import.meta.url), 'utf8'));
-    const managerPassword = 'isolated-manager-password';
+    const managerPassword = 'isolated-manager-123';
     const salesPassword = 'isolated-sales-password';
     const warehousePassword = 'isolated-warehouse-password';
     const accountId = 'central-admin';
     const secret = 'isolated-superadmin-test-secret-12345678';
     type Statement = Parameters<Parameters<typeof worker.fetch>[1]['AUTH_DB']['batch']>[0][number];
+    t.mock.method(globalThis, 'fetch', async () => Response.json([{ revision: 0, snapshot: { db: {} } }]));
     const env = {
+      SUPABASE_URL: 'https://store.example.test',
+      SUPABASE_SECRET_KEY: 'sb_secret_test',
+      SZKC_STORE: 'relational',
       SZKC_PUBLIC_ORIGIN: 'https://appliance.example.test',
       SZKC_MANAGER_PASSWORD: managerPassword,
       SZKC_SALES_PASSWORD: salesPassword,
@@ -79,7 +83,7 @@ test('Worker issues a Manager session only for a fresh, authorized central hando
     const staffToken = /^szkc_staff=([\w-]{43}); HttpOnly; SameSite=Strict; Secure; Path=\/api$/.exec(cookie)?.[1];
     assert(staffToken);
     const session = db.prepare('SELECT account, scope FROM auth_sessions WHERE token = ?').get(digest(staffToken));
-    assert.equal(session?.account, 'admin@gmail.com');
+    assert.equal(session?.account, 'appliance@szkc.test');
     assert.equal(session?.scope, 'staff:' + digest([managerPassword, salesPassword, warehousePassword].join(':')));
     const replay = await redeem(handoff);
     assert.equal(replay.status, 403);

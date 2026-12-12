@@ -2,7 +2,7 @@ import { DatabaseSync } from 'node:sqlite';
 import { makeSeed } from '../src/shared/domain/seed.ts';
 import type { Database } from '../src/shared/domain/types.ts';
 
-const entities = ['products', 'customers', 'suppliers', 'orders', 'movements', 'purchases', 'claims', 'installments', 'audit'] as const;
+const entities = ['products', 'customers', 'suppliers', 'orders', 'movements', 'purchases', 'claims', 'installments', 'accountProfiles', 'audit'] as const;
 
 export function openDatabase(path: string, seed = true) {
   const sql = new DatabaseSync(path);
@@ -35,6 +35,7 @@ export function openDatabase(path: string, seed = true) {
   function read(): Database {
     const data = { version: 1 };
     for (const entity of entities) Object.assign(data, { [entity]: list.all(entity).map(({ payload }) => JSON.parse(String(payload))) });
+    if (!(data as Database).accountProfiles?.length) delete (data as Database).accountProfiles;
     (data as Database).audit.reverse();
     return data as Database;
   }
@@ -42,7 +43,7 @@ export function openDatabase(path: string, seed = true) {
     for (const entity of entities) {
       if (previous[entity] === next[entity]) continue;
       const old = new Map(previous[entity]?.map(row => [row.id, row]));
-      const rows = entity === 'audit' ? [...next[entity]].reverse() : next[entity];
+      const rows = entity === 'audit' ? [...next[entity]].reverse() : next[entity] ?? [];
       for (const row of rows) {
         const prior = old.get(row.id);
         if (prior !== row) save.run(entity, row.id, JSON.stringify(row));

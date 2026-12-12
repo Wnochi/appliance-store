@@ -1,0 +1,722 @@
+[
+  {
+    "id": 7706414612687,
+    "title": "TAC-24CWI/UJE2 TCL 2.5HP iOT WNDW INV AC FULL DC",
+    "handle": "tac-24cwi-uje2-tcl-2-5hp-iot-wndw-inv-ac-full-dc",
+    "vendor": "TCL",
+    "product_type": "Air Conditioner",
+    "price": "33995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10177764_0437562a-ecaa-4903-8ee6-a3c625d1c981.jpg?v=1755855172"
+  },
+  {
+    "id": 7964989292751,
+    "title": "AR70H13D1HWN/XTC SAMSUNG 1.5HP INV SPLIT AC",
+    "handle": "ar70h13d1hwn-xtc-samsung-1-5hp-inv-split-ac",
+    "vendor": "Samsung",
+    "product_type": "Air Conditioner",
+    "price": "29995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/AR70H10D1HWNTC_001_Front_White_87fad62e-90f5-4538-9a46-d3375c1ba6fd.jpg?v=1792719460"
+  },
+  {
+    "id": 7805457694927,
+    "title": "HSN/U18ISA LG 2HP INV SPLIT AC",
+    "handle": "hsn-u18isa-lg-2hp-inv-split-ac",
+    "vendor": "LG",
+    "product_type": "Air Conditioner",
+    "price": "37995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/HS-09ISA_LeftSIde_LowPerspectiveFRONT-CLOSED_b434e4fa-fcd0-4bb9-99c4-3385ca436b40.jpg?v=1771563453"
+  },
+  {
+    "id": 7558649807055,
+    "title": "42/38CAC012308-1 CARRIER 1.5HP SPLIT INV AC OPTIMA",
+    "handle": "42-38cac012308-carrier-1-5hp-split-inv-ac-optima",
+    "vendor": "Carrier",
+    "product_type": "Air Conditioner",
+    "price": "36340.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10175810.jpg?v=1729816487"
+  },
+  {
+    "id": 7947049271503,
+    "title": "CS/CU-TU12CKQ PANASONIC 1.5HP STD INV SPLIT AC",
+    "handle": "cs-cu-tu12ckq-panasonic-1-5hp-std-inv-split-ac",
+    "vendor": "Panasonic",
+    "product_type": "Air Conditioner",
+    "price": "44365.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/TU_F_FLAPCLOSE_r2_db94052b-c4e3-4415-a767-40aa9e0566d5.jpg?v=1789714879"
+  },
+  {
+    "id": 7859496583375,
+    "title": "TAC-06CWI/UB2 TCL 0.6HP AI WNDW INV AC TD",
+    "handle": "tac-06cwi-ub2-tcl-0-6hp-ai-wndw-inv-ac-td",
+    "vendor": "TCL",
+    "product_type": "Air Conditioner",
+    "price": "14296.75",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/TAC-06CWIUB2.jpg?v=1778141899"
+  },
+  {
+    "id": 7850478207183,
+    "title": "AR60H18D1FWN/XTC SAMSUNG 2HP INV SPLIT AC",
+    "handle": "ar60h18d1fwn-xtc-samsung-2hp-inv-split-ac",
+    "vendor": "Samsung",
+    "product_type": "Air Conditioner",
+    "price": "41995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/AR60H24D1FWNfrontopen_50ea1ccc-a373-4869-acd2-703421df1d47.jpg?v=1777003552"
+  },
+  {
+    "id": 7945689497807,
+    "title": "WCART009EEV CARRIER 1HP WINDOW TYPE INVERTER AIRCO",
+    "handle": "wcart009eev-carrier-1hp-window-type-inverter-airco",
+    "vendor": "Carrier",
+    "product_type": "Air Conditioner",
+    "price": "31920.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10180422-WCART009EEV.jpg?v=1789546656"
+  },
+  {
+    "id": 7915092246735,
+    "title": "CS/CU-TU9CKQ PANASONIC 1HP STD INV SPLIT AC",
+    "handle": "cs-cu-tu9ckq-panasonic-1hp-std-inv-split-ac",
+    "vendor": "Panasonic",
+    "product_type": "Air Conditioner",
+    "price": "38145.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/TU_F_FLAPCLOSE_r2.jpg?v=1789032104"
+  },
+  {
+    "id": 7724055822543,
+    "title": "TAC-13CSD/KEI2 TCL 1.5HP AI SPLIT INV AC FULL DC",
+    "handle": "tac-13csd-kei2-tcl-1-5hp-ai-split-inv-ac-full-dc",
+    "vendor": "TCL",
+    "product_type": "Air Conditioner",
+    "price": "22995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/1017770-74-front_ffd177e6-d9d1-40b2-a392-2c93e3e8ea6b.jpg?v=1757567425"
+  },
+  {
+    "id": 7945004548303,
+    "title": "AR70H18D1HWN/XTC SAMSUNG 2HP INV SPLIT AC",
+    "handle": "ar70h18d1hwn-xtc-samsung-2hp-inv-split-ac",
+    "vendor": "Samsung",
+    "product_type": "Air Conditioner",
+    "price": "43995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/AR70H10D1HWNTC_002_FrontOpen_White_1d852515-7502-4e07-9401-14a413ea82cc.jpg?v=1789532854"
+  },
+  {
+    "id": 7920884318415,
+    "title": "WCART006EEV CARRIER 0.5HP WDW INV AC TD OPTIMA",
+    "handle": "wcart006eev-carrier-0-5hp-wdw-inv-ac-td-optima",
+    "vendor": "Carrier",
+    "product_type": "Air Conditioner",
+    "price": "16245.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179195-10179638_c6926c1b-7b00-4f82-ba05-3bee530c10b7.jpg?v=1786440640"
+  },
+  {
+    "id": 7920844767439,
+    "title": "CTF119ICG 11.9CUFT CONDURA TMNF INV REF",
+    "handle": "ctf119icg-11-9cuft-condura-tmnf-inv-ref",
+    "vendor": "Condura",
+    "product_type": "Refrigerator",
+    "price": "29195.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CTF119iCGFrontClose-2048x2048.jpg?v=1786417394"
+  },
+  {
+    "id": 7739115438287,
+    "title": "CCF180DCi 18CUFT CONDURA DC INV CHEST FREEZER",
+    "handle": "ccf180dci-18cuft-condura-dc-inv-chest-freezer",
+    "vendor": "Condura",
+    "product_type": "Freezer",
+    "price": "37795.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CCF180DCiFront.png?v=1760430248"
+  },
+  {
+    "id": 7646849532111,
+    "title": "RVS-G245PZ 24.5CUFT LG SIDE BY SIDE INVERTER REF",
+    "handle": "rvs-g245pz-24-5cuft-lg-side-by-side-inverter-ref",
+    "vendor": "LG",
+    "product_type": "Refrigerator",
+    "price": "95395.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10175809RVS-G245PZ.jpg?v=1748401529"
+  },
+  {
+    "id": 7561294741711,
+    "title": "NR-WY720ZMMP 25.7CUFT PANASONIC MULTI DOOR INV REF",
+    "handle": "nr-wy720zmmp-25-7cuft-panasonic-multi-door-inv-ref",
+    "vendor": "Panasonic",
+    "product_type": "Refrigerator",
+    "price": "143995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/NR-WY720ZMM_DarkMirror_Front6.jpg?v=1730348475"
+  },
+  {
+    "id": 7948919406799,
+    "title": "ISUP-85H 8.5CUFT FUJIDENZO SHOWCASE CHILLER HD INV",
+    "handle": "isup-85h-8-5cuft-fujidenzo-showcase-chiller-hd-inv",
+    "vendor": "Fujidenzo",
+    "product_type": "Refrigerator",
+    "price": "24095.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10175721ISUP-85H.jpg?v=1790216789"
+  },
+  {
+    "id": 7742890770639,
+    "title": "RB45DG600ES9TC 16.2CUFT SAMSUNG BMF INV REF",
+    "handle": "rb45dg600es9tc-16-2cuft-samsung-bmf-inv-ref",
+    "vendor": "Samsung",
+    "product_type": "Refrigerator",
+    "price": "38495.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10176009RB45DG600ES9TC.jpg?v=1761211263"
+  },
+  {
+    "id": 7811743187151,
+    "title": "IFC-110GDF 11CUFT FUJIDENZO INVERTER CHEST FREEZER",
+    "handle": "ifc-110gdf-11cuft-fujidenzo-inverter-chest-freezer",
+    "vendor": "Fujidenzo",
+    "product_type": "Freezer",
+    "price": "19900.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/WhatsAppImage2026-03-03at2.42.19PM.jpg?v=1772524085"
+  },
+  {
+    "id": 7722394845391,
+    "title": "CSS207i 19.4CUFT CONDURA SBS INV REF-BLK GLASS",
+    "handle": "css207i-19-4cuft-condura-sbs-inv-ref-blk-glass",
+    "vendor": "Condura",
+    "product_type": "Refrigerator",
+    "price": "47695.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10176890CSS207i.jpg?v=1757409050"
+  },
+  {
+    "id": 7559625834703,
+    "title": "RVF-X208MC 20.8CUFT LG FRENCH DOOR INVERTER REF",
+    "handle": "rvf-x208mc-20-8cuft-lg-french-door-inverter-ref",
+    "vendor": "LG",
+    "product_type": "Refrigerator",
+    "price": "111995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/F-Next8_X_Best_GC-X22FFQAB_RVF-X208MC_Front1.jpg?v=1730172554"
+  },
+  {
+    "id": 7844814094543,
+    "title": "NR-BX471HWKP 14.8CUFT PANASONIC BMF INV REF",
+    "handle": "nr-bx471hwkp-14-8cuft-panasonic-bmf-inv-ref",
+    "vendor": "Panasonic",
+    "product_type": "Refrigerator",
+    "price": "42695.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10178829.jpg?v=1776400793"
+  },
+  {
+    "id": 7948364316879,
+    "title": "CTF650i 6.3CUFT CONDURA TMNF INV REF",
+    "handle": "ctf650i-6-3cuft-condura-tmnf-inv-ref",
+    "vendor": "Condura",
+    "product_type": "Refrigerator",
+    "price": "16695.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10178954CTF650iFront.jpg?v=1790136307"
+  },
+  {
+    "id": 7573221933263,
+    "title": "RVS-B245DG1 24.5CUFT LG SIDE BY SIDE INV REF",
+    "handle": "rvs-b245dg1-24-5cuft-lg-side-by-side-inv-ref",
+    "vendor": "LG",
+    "product_type": "Refrigerator",
+    "price": "56150.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/1.jpg?v=1746592861"
+  },
+  {
+    "id": 7868957655247,
+    "title": "F2520RNTG LG 20/10KG COMBI INV WASHER DRYER",
+    "handle": "f2520rntg-lg-20-10kg-front-load-combo-washer-dryer",
+    "vendor": "LG",
+    "product_type": "Washing Machine/Dryer",
+    "price": "60495.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/F2520RNTG-Front.jpg?v=1779544110"
+  },
+  {
+    "id": 7983489548495,
+    "title": "TWA85-F430W TCL 8.5KG TOPLOAD WM",
+    "handle": "twa85-f430w-tcl-8-5kg-topload-wm",
+    "vendor": "TCL",
+    "product_type": "Washing Machine/Dryer",
+    "price": "14395.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179608TWA85-F430W-Front.jpg?v=1794466362"
+  },
+  {
+    "id": 7023980544207,
+    "title": "WD16T6300GP/TC 16/10KG SAMSUNG COMBI AI INV WM DRY",
+    "handle": "wd16t6300gp-tc-16-10kg-samsung-combi-ai-inv-wm-dry",
+    "vendor": "Samsung",
+    "product_type": "Washing Machine/Dryer",
+    "price": "60995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/10172310-1.jpg?v=1649737644"
+  },
+  {
+    "id": 7968161628367,
+    "title": "NA-S20DG1BPH PANASONIC 10/7KG COMBI INV WM",
+    "handle": "na-s20dg1bph-panasonic-10-7kg-combi-inv-wm",
+    "vendor": "Panasonic",
+    "product_type": "Washing Machine/Dryer",
+    "price": "41495.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10180465NA-S20DG1BPH.jpg?v=1793451192"
+  },
+  {
+    "id": 7170527264975,
+    "title": "AWD-72AWP WHIRLPOOL FRONT LOAD DRYER",
+    "handle": "awd-72awp-whirlpool-front-load-dryer",
+    "vendor": "Whirlpool",
+    "product_type": "Washing Machine/Dryer",
+    "price": "24295.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/AWD72AWPFRONT.jpg?v=1675739018"
+  },
+  {
+    "id": 6924263063759,
+    "title": "ES-D9518(WH) 9.5KG SHARP SPIN DRYER",
+    "handle": "es-d9518wh-9-5kg-sharp-spin-dryer",
+    "vendor": "Sharp",
+    "product_type": "Washing Machine/Dryer",
+    "price": "6010.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/ES-D7018_D9518_WH.jpg?v=1637569669"
+  },
+  {
+    "id": 7731136659663,
+    "title": "JWS-1300 FUJIDENZO 13KG MEGA SINGLE TUB",
+    "handle": "jws-1300-fujidenzo-13kg-mega-single-tub",
+    "vendor": "Fujidenzo",
+    "product_type": "Washing Machine/Dryer",
+    "price": "8295.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10177038JWS-1300.jpg?v=1758702036"
+  },
+  {
+    "id": 7870474911951,
+    "title": "F2515SNEG LG 15KG FRONTLOAD AI INV WASHER",
+    "handle": "f2515sneg-lg-15kg-frontload-ai-inv-washer",
+    "vendor": "LG",
+    "product_type": "Washing Machine/Dryer",
+    "price": "47995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/F2515SNEG-Front.jpg?v=1779861083"
+  },
+  {
+    "id": 7967004688591,
+    "title": "TWF105-S30DW TCL 10.5KG FRONTLOAD INV WM",
+    "handle": "twf105-s30dw-tcl-10-5kg-frontload-inv-wm",
+    "vendor": "TCL",
+    "product_type": "Washing Machine/Dryer",
+    "price": "23995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179655TWF105-S30DW-Front.jpg?v=1793244955"
+  },
+  {
+    "id": 7677783015631,
+    "title": "WW13BB944DGBTC SAMSUNG BESPOKE 13KG FL AI INV WM",
+    "handle": "ww13bb944dgbtc-samsung-bespoke-13kg-fl-ai-inv-wm",
+    "vendor": "Samsung",
+    "product_type": "Washing Machine/Dryer",
+    "price": "52395.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10176804.jpg?v=1753178937"
+  },
+  {
+    "id": 7870522294479,
+    "title": "NH-XE21R1 PANASONIC 10.5KG HEATPUMP INV DRYER",
+    "handle": "nh-xe21r1-panasonic-10-5kg-heatpump-inv-dryer",
+    "vendor": "Panasonic",
+    "product_type": "Washing Machine/Dryer",
+    "price": "51995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/NH-XE21R1.jpg?v=1780309167"
+  },
+  {
+    "id": 7947763187919,
+    "title": "WFRB752BHW/3 WHIRLPOOL 7.5KG FRONTLOAD INV WM",
+    "handle": "wfrb752bhw-3-whirlpool-7-5kg-frontload-inv-wm",
+    "vendor": "Whirlpool",
+    "product_type": "Washing Machine/Dryer",
+    "price": "25995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179197-WFRB752BHW3Front_d78cd2a0-3c81-4289-9314-3a7d0f88f8b7.jpg?v=1789982231"
+  },
+  {
+    "id": 7995777122511,
+    "title": "LED 75X79K SKYWORTH 75\" QD MINI LED 120HZ GOOGLE TV",
+    "handle": "led-75x79k-skyworth-75-qd-mini-led-120hz-google-tv",
+    "vendor": "Skyworth",
+    "product_type": "Television",
+    "price": "68990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_8eaf60f2-db24-40d3-8eb6-0d158cf4b806.jpg?v=1795409010"
+  },
+  {
+    "id": 7904018038991,
+    "title": "UA50U8500HGXXP SAMSUNG 50`` CRYSTAL UHD 4K SMART TV",
+    "handle": "ua50u8500hgxxp-samsung-50-crystal-uhd-4k-smart-tv",
+    "vendor": "Samsung",
+    "product_type": "Television",
+    "price": "24390.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_25eb93f1-c459-4ba7-8fa3-c9b084b286dc.jpg?v=1784533969"
+  },
+  {
+    "id": 7904617464015,
+    "title": "LED-43S5K TCL 43`` QLED FHD GOOGLE TV",
+    "handle": "led-43s5k-tcl-43-qled-fhd-google-tv",
+    "vendor": "TCL",
+    "product_type": "Television",
+    "price": "16990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_9cca1dd4-90a8-4c3c-b3ba-7c415afc7df6.jpg?v=1784601020"
+  },
+  {
+    "id": 7963739947215,
+    "title": "55QNED80BSA LG 55\" QNED 4K AI SMART TV",
+    "handle": "55qned80bsa-lg-55-qned-4k-ai-smart-tv",
+    "vendor": "LG",
+    "product_type": "Television",
+    "price": "34990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_91682c98-ae06-479f-ab62-fb44c5d1280a.jpg?v=1792465151"
+  },
+  {
+    "id": 7947759550671,
+    "title": "K-65XR50 SONY 65\" 4K MINI LED GOOGLE TV",
+    "handle": "k-65xr50-sony-65-4k-mini-led-google-tv",
+    "vendor": "Sony",
+    "product_type": "Television",
+    "price": "89990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/FRONT_6aeda56e-100d-4237-bc10-a3242dcc0320.jpg?v=1789962803"
+  },
+  {
+    "id": 7995753988303,
+    "title": "LED 65X79K SKYWORTH 65\" QD MINI LED 120HZ GOOGLE TV",
+    "handle": "led-65x79k-skyworth-65-qd-mini-led-120hz-google-tv",
+    "vendor": "Skyworth",
+    "product_type": "Television",
+    "price": "56990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_3ff8bc6b-2723-4e77-b406-0501db2ba326.jpg?v=1795408707"
+  },
+  {
+    "id": 7935648235727,
+    "title": "UA98U9000HGXXP SAMSUNG 98\" CRYSTAL UHD 4K SMART TV",
+    "handle": "ua98u9000hgxxp-samsung-98-crystal-uhd-4k-smart-tv",
+    "vendor": "Samsung",
+    "product_type": "Television",
+    "price": "143990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_7e0f2b61-1ea7-4430-93f7-7f7a83144339.jpg?v=1789713964"
+  },
+  {
+    "id": 7668272038095,
+    "title": "LED-40V5C TCL 40`` GOOGLE QLED TV",
+    "handle": "led-40v5c-tcl-40-google-qled-tv",
+    "vendor": "TCL",
+    "product_type": "Television",
+    "price": "15990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/V5C1.jpg?v=1752468575"
+  },
+  {
+    "id": 7904031965391,
+    "title": "43NU855BPSA LG 43`` NANO UHD 4K AI SMART TV",
+    "handle": "43nu855bpsa-lg-43-nano-uhd-4k-ai-smart-tv",
+    "vendor": "LG",
+    "product_type": "Television",
+    "price": "21990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_89aa5ec7-3fce-44f3-a194-c4f5efee1dee.jpg?v=1785896348"
+  },
+  {
+    "id": 7947746836687,
+    "title": "K-55XR31PM2 SONY 55\" BRAVIA 3 II 4K HDR GOOGLE TV",
+    "handle": "k-55xr31pm2-sony-55-bravia-3-ii-4k-hdr-google-tv",
+    "vendor": "Sony",
+    "product_type": "Television",
+    "price": "49990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_4fadd807-9cb8-44ff-959c-d7bae8f3ee82.jpg?v=1789961501"
+  },
+  {
+    "id": 7995710439631,
+    "title": "LED 55X79K SKYWORTH 55\" QD MINI LED 120HZ GOOGLE TV",
+    "handle": "led-55x79k-skyworth-55-qd-mini-led-120hz-google-tv",
+    "vendor": "Skyworth",
+    "product_type": "Television",
+    "price": "40490.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_1dbc3387-65d9-4c07-83f6-f70df04b13b8.jpg?v=1795408155"
+  },
+  {
+    "id": 7946865148111,
+    "title": "UA65M82HAGXXP SAMSUNG 65\" MINI LED 4K SMART TV",
+    "handle": "ua65m82hagxxp-samsung-65-mini-led-4k-smart-tv",
+    "vendor": "Samsung",
+    "product_type": "Television",
+    "price": "50990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_a475efc5-1da6-466e-ac8b-c8a825a62fff.jpg?v=1789694301"
+  },
+  {
+    "id": 7934067081423,
+    "title": "AH20FSTINV26BLB AHAM W.DISP BOT.LOAD BLK INVERTER",
+    "handle": "ah20fstinv26blb-aham-w-disp-bot-load-blk-inverter",
+    "vendor": "American Home",
+    "product_type": "Water Care",
+    "price": "8995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/AH20FSTINV26BLB.jpg?v=1788340980"
+  },
+  {
+    "id": 7982303707343,
+    "title": "LIFE 10S JISULIFE PH EDITION 5000MAH",
+    "handle": "life-10s-jisulife-ph-edition-5000mah",
+    "vendor": "Jisulife",
+    "product_type": "Fans",
+    "price": "1421.25",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/Front_fa5f9caf-c351-4880-97e3-a2d64dfaace2.jpg?v=1794276505"
+  },
+  {
+    "id": 7977295904975,
+    "title": "DD23GMWE1.APH LG 40L DEHUMIDIFIER",
+    "handle": "dd23gmwe1-aph-lg-40l-dehumidifier",
+    "vendor": "LG",
+    "product_type": "Air Cleaner",
+    "price": "25193.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/1_6bcd65b8-062e-4290-88c6-930229ad70f0.jpg?v=1793847286"
+  },
+  {
+    "id": 7853427130575,
+    "title": "IT-509 IMARFLEX 9L OVEN TOASTER",
+    "handle": "it-509-imarflex-9l-oven-toaster",
+    "vendor": "Imarflex",
+    "product_type": "DAP - Electric Oven",
+    "price": "2190.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/IT-509.jpg?v=1777017412"
+  },
+  {
+    "id": 7843970875599,
+    "title": "WF-6083 ASAHI 16\" WALL FAN",
+    "handle": "wf-6083-asahi-16-wall-fan",
+    "vendor": "Asahi",
+    "product_type": "Fans",
+    "price": "2395.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/AsahiWF-6083-front.jpg?v=1776301971"
+  },
+  {
+    "id": 7020319342799,
+    "title": "CTF-461R CAMEL TOWER FAN WHT",
+    "handle": "ctf-461r-camel-tower-fan-wht",
+    "vendor": "Camel",
+    "product_type": "Fans",
+    "price": "2952.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/TowerFan.jpg?v=1649228827"
+  },
+  {
+    "id": 7914902257871,
+    "title": "IME-28BL FUJIDENZO 28L INVERTER DIG MICROWAVE OVEN",
+    "handle": "ime-28bl-fujidenzo-28l-inverter-dig-microwave-oven",
+    "vendor": "Fujidenzo",
+    "product_type": "DAP - Microwave",
+    "price": "5445.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/front_0f3eeb3c-3bcc-48d5-a049-30cb6af7cf5d.jpg?v=1786005850"
+  },
+  {
+    "id": 7963779694799,
+    "title": "OT-102 ASAHI 10L PEBBLE OVEN TOASTER",
+    "handle": "ot-102-asahi-10l-pebble-oven-toaster",
+    "vendor": "Asahi",
+    "product_type": "DAP - Electric Oven",
+    "price": "1950.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/OT-102ASAHI10LPEBBLEOVENTOASTER.jpg?v=1792481586"
+  },
+  {
+    "id": 7963779399887,
+    "title": "EK-017 ASAHI 1.7L PEBBLE ELEC KETTLE",
+    "handle": "ek-017-asahi-1-7l-pebble-elec-kettle",
+    "vendor": "Asahi",
+    "product_type": "DAP - Electric Kettle",
+    "price": "990.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/EK-017ASAHI1.7LPEBBLEELECKETTLE.jpg?v=1792471411"
+  },
+  {
+    "id": 7963775992015,
+    "title": "RC-87 ASAHI 8CUPS PEBBLE RICE COOKER",
+    "handle": "rc-87-asahi-8cups-pebble-rice-cooker",
+    "vendor": "Asahi",
+    "product_type": "DAP - Rice Cooker",
+    "price": "1400.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/RC-87ASAHI8CUPSPEBBLERICECOOKER_1.jpg?v=1792469669"
+  },
+  {
+    "id": 7947781996751,
+    "title": "CK-1780GT CAMEL 1.7L DIG GLASS ELEC KETTLE",
+    "handle": "ck-1780gt-camel-1-7l-dig-glass-elec-kettle",
+    "vendor": "Camel",
+    "product_type": "DAP - Electric Kettle",
+    "price": "1300.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CK-1780GT.jpg?v=1789980119"
+  },
+  {
+    "id": 7568938303695,
+    "title": "P-HD2581-91/90 PHILIPS BREAD TOASTER",
+    "handle": "p-hd2581-91-philips-bread-toaster",
+    "vendor": "Philips",
+    "product_type": "DAP - Electric Oven",
+    "price": "2495.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/HD2581-91.jpg?v=1762154811"
+  },
+  {
+    "id": 7904618315983,
+    "title": "CI-280S ASAHI 3-IN-1 GARMENT STEAMER",
+    "handle": "ci-280s-asahi-3-in-1-garment-steamer",
+    "vendor": "Asahi",
+    "product_type": "DAP - Flat Iron",
+    "price": "1890.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CI-280S.png?v=1784602823"
+  },
+  {
+    "id": 7915069178063,
+    "title": "AMW-GINV26025BL AME HOME 25L DIG INV MICROWAVE",
+    "handle": "amw-ginv26025bl-ame-home-25l-dig-inv-microwave",
+    "vendor": "American Home",
+    "product_type": "DAP - Microwave",
+    "price": "4995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/FRONT_9c866629-63d6-4e0a-804b-856f8b748a29.jpg?v=1786072553"
+  },
+  {
+    "id": 7012218142927,
+    "title": "ZE3708/ZE370865 TEFAL FRUTELIA PLUS JUICE EXTRACTOR",
+    "handle": "tf-ze3708-frutelia-plus-juice-extractor",
+    "vendor": "Tefal",
+    "product_type": "Consignor DAP - Juicer",
+    "price": "4556.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/TefalSMApplianceProd_ZE37083.jpg?v=1648191846"
+  },
+  {
+    "id": 7316204912847,
+    "title": "PK-15LGW 3D 1.5L GLASS ELECTRIC KETTLE",
+    "handle": "pk-15lgw-3d-1-5l-glass-electric-kettle",
+    "vendor": "3D",
+    "product_type": "DAP - Electric Kettle",
+    "price": "1150.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/PK-15LGW.jpg?v=1756363155"
+  },
+  {
+    "id": 7258337411279,
+    "title": "WD-108 ASAHI BOTTOMLOAD W.DISP BLK",
+    "handle": "wd-108-asahi-bottomload-w-disp-blk",
+    "vendor": "Asahi",
+    "product_type": "Water Care",
+    "price": "10765.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/WD-1082048x2048.jpg?v=1695789591"
+  },
+  {
+    "id": 7568945545423,
+    "title": "MS2032GAS LG 20L DIG MICROWAVE OVEN",
+    "handle": "ms2032gas-lg-20l-dig-microwave-oven",
+    "vendor": "LG",
+    "product_type": "DAP - Microwave",
+    "price": "4995.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/2048x2048_MS2032GAS_1.jpg?v=1742792850"
+  },
+  {
+    "id": 7844813897935,
+    "title": "IRJ-65T IMARFLEX 0.6L WHITE PORTABLE COOKER & WARMER",
+    "handle": "irj-65t-imarflex-0-6l-white-portable-cooker-warmer",
+    "vendor": "Imarflex",
+    "product_type": "DAP - Rice Cooker",
+    "price": "1490.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/IRJ-65T.jpg?v=1776396502"
+  },
+  {
+    "id": 7660628902095,
+    "title": "IAF-790DW IMARFLEX 9L DIGITAL AIR FRYER",
+    "handle": "iaf-790dw-imarflex-9l-digital-air-fryer",
+    "vendor": "Imarflex",
+    "product_type": "DAP - Air Fryer",
+    "price": "6140.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/IAF-790DW1.jpg?v=1750823364"
+  },
+  {
+    "id": 7904635125967,
+    "title": "WM-E6001RC CAMEL 60L BLK ELEC OVEN",
+    "handle": "wm-e6001rc-camel-60l-blk-elec-oven",
+    "vendor": "Camel",
+    "product_type": "DAP - Electric Oven",
+    "price": "6700.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179304.jpg?v=1784623140"
+  },
+  {
+    "id": 7558752731343,
+    "title": "KO261866 TEFAL 1L SAFE'TEA KETTLE",
+    "handle": "ko261866-tefal-1l-safetea-kettle",
+    "vendor": "Tefal",
+    "product_type": "Consignor DAP - Kettle",
+    "price": "3036.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/TefalKO261866.jpg?v=1729652582"
+  },
+  {
+    "id": 7568937812175,
+    "title": "P-NA231-00 PHILIPS 6.2L BLK DIGITAL AIR FRYER",
+    "handle": "p-na231-00-philips-6-2l-blk-digital-air-fryer",
+    "vendor": "Philips",
+    "product_type": "DAP - Air Fryer",
+    "price": "5996.25",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/NA231front.jpg?v=1731461618"
+  },
+  {
+    "id": 7947776688335,
+    "title": "CBL-1140G CAMEL 1.5L GLASS BLENDER",
+    "handle": "cbl-1140g-camel-1-5l-glass-blender",
+    "vendor": "Camel",
+    "product_type": "DAP - Blender",
+    "price": "1750.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CBL-1140G.jpg?v=1789977618"
+  },
+  {
+    "id": 7947775803599,
+    "title": "CAF-651D CAMEL 6.5L DIG AIR FRYER",
+    "handle": "caf-651d-camel-6-5l-dig-air-fryer",
+    "vendor": "Camel",
+    "product_type": "DAP - Air Fryer",
+    "price": "3780.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/CAF-651D.jpg?v=1789975739"
+  },
+  {
+    "id": 7947013685455,
+    "title": "SF-45NA 3D NOVA AIRE SF 18\"",
+    "handle": "sf-45na-3d-nova-aire-sf-18",
+    "vendor": "3D",
+    "product_type": "Fans",
+    "price": "3195.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/Front_ae3fc8d4-d144-4922-a656-d9884f90cff0.jpg?v=1789703518"
+  },
+  {
+    "id": 7920846995663,
+    "title": "BL-818 ASAHI 1.5L WHT GLASS BLENDER",
+    "handle": "bl-818-asahi-1-5l-wht-glass-blender",
+    "vendor": "Asahi",
+    "product_type": "DAP - Blender",
+    "price": "2240.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/BL-818ASAHI1.5LWHT.jpg?v=1789702071"
+  },
+  {
+    "id": 7163767816399,
+    "title": "IB-635G IMARFLEX 1.5L MULTI-BLENDER GLASS JAR",
+    "handle": "ib-635g-imarflex-1-5l-multi-blender-glass-jar",
+    "vendor": "Imarflex",
+    "product_type": "DAP - Blender",
+    "price": "2090.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/products/IB-635G.jpg?v=1674200985"
+  },
+  {
+    "id": 7943472939215,
+    "title": "RK5354Y1 TEFAL POP 4 CUPS EUCALYPTUS RICE COOKER",
+    "handle": "rk5354y1-tefal-pop-4-cups-eucalyptus-rice-cooker",
+    "vendor": "Tefal",
+    "product_type": "Consignor DAP - Rice Cooker",
+    "price": "5596.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/RK5354_FRONT.jpg?v=1789463831"
+  },
+  {
+    "id": 7943311098063,
+    "title": "EY130840 TEFAL EASY FRY HEALTHY AIR FRYER",
+    "handle": "ey130840-tefal-easy-fry-healthy-air-fryer",
+    "vendor": "Tefal",
+    "product_type": "Consignor DAP - Air Fryer and Oven",
+    "price": "5596.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/EY130840_FRONT.jpg?v=1789454487"
+  },
+  {
+    "id": 7943164952783,
+    "title": "HV1841G0 TEFAL INSTANT DRY POWER HAIR DRYER",
+    "handle": "hv1841g0-tefal-instant-dry-power-hair-dryer",
+    "vendor": "Tefal",
+    "product_type": "Consignor DAP - Hair Dryer",
+    "price": "3036.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/HV1841G0_FRONT.jpg?v=1789447109"
+  },
+  {
+    "id": 7935639388367,
+    "title": "AEO-DGON2623LB AME HOME 23L BLK DIG ELEC OVEN",
+    "handle": "aeo-dgon2623lb-ame-home-23l-blk-dig-elec-oven",
+    "vendor": "American Home",
+    "product_type": "DAP - Electric Oven",
+    "price": "4695.00",
+    "image": "https://cdn.shopify.com/s/files/1/0508/1795/8095/files/10179999.jpg?v=1788487881"
+  }
+]

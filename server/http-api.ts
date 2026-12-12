@@ -2,13 +2,15 @@ import { createHash, randomBytes, scrypt, timingSafeEqual } from 'node:crypto';
 import { promisify } from 'node:util';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import { type BranchStore, type Credential } from './branch-store.ts';
+import { profile, sessionKey, accounts, updateAccount } from './account-management.ts';
 import { execute } from './operations.ts';
-import { salesDetail } from '../src/features/reporting/sales-detail.ts';
+import { centralSalesOrders, salesDetail } from '../src/features/reporting/sales-detail.ts';
 import { salesSummary, salesSummaryReport } from '../src/features/reporting/sales-summary.ts';
 import { customerSession, registerCustomer } from '../src/shared/domain/customer-domain.ts';
-const DEMO_ADMIN_EMAIL = 'admin@gmail.com';
-const DEMO_ADMIN_PASSWORD = 'admin123!';
+const DEMO_ADMIN_EMAIL = 'appliance@szkc.test';
+const DEMO_ADMIN_PASSWORD = 'Test1234!';
 import { branchDate } from '../src/shared/domain/branch-date.ts';
+import { stockSnapshot } from '../src/shared/domain/domain.ts';
 import { BRANCH, HISTORY_START, DEMO_DATE, type Database, type Session, type Role } from '../src/shared/domain/types.ts';
 import type { Command } from '../src/shared/domain/api-types.ts';
 
@@ -17,6 +19,7 @@ export const digest = (value: string) => createHash('sha256').update(value).dige
 export const newToken = () => randomBytes(32).toString('base64url');
 export const sessionLifetime = 8 * 60 * 60;
 const staffDefaults = [DEMO_ADMIN_PASSWORD, 'SalesDemo123!', 'WarehouseDemo123!'];
+const blockedHostedPasswords = ['admin123!', 'SalesDemo123!', 'WarehouseDemo123!'];
 const staffPasswordKeys = ['SZKC_MANAGER_PASSWORD', 'SZKC_SALES_PASSWORD', 'SZKC_WAREHOUSE_PASSWORD'];
 export type HostedApi = { origin: string; passwords: string[] };
 
@@ -25,8 +28,9 @@ export function hostedApiOptions(env: NodeJS.ProcessEnv): HostedApi {
   const parsed = URL.parse(origin);
   if (parsed?.protocol !== 'https:' || parsed.origin !== origin) throw new Error('SZKC_PUBLIC_ORIGIN must be a canonical HTTPS origin without a trailing slash.');
   const passwords = staffPasswordKeys.map(key => env[key] || '');
-  if (new Set(passwords).size !== passwords.length || passwords.some(p => p.length < 16 || p.length > 256 || staffDefaults.includes(p))) {
-    throw new Error('Set distinct hosted staff passwords between 16 and 256 characters.');
+  if (new Set(passwords).size !== passwords.length || passwords.some((password, index) =>
+    password.length < (index === 0 ? 6 : 16) || password.length > (index === 0 ? 20 : 256) || blockedHostedPasswords.includes(password))) {
+    throw new Error('Set a Manager password of 6–20 characters. Sales and Warehouse passwords must be 16–256 characters. Demo passwords are blocked.');
   }
   return { origin, passwords };
 }
@@ -69,8 +73,8 @@ async function readBody(req: IncomingMessage) {
 }
 
 export function staffAccounts(hosted?: HostedApi) {
-  const staff: { email: string; password: string; role: Role; name: string }[] = [
-    { email: DEMO_ADMIN_EMAIL, role: 'manager', name: 'Shop Admin', password: '' },
+  const staff: { email: string; password: string; role: Role; name: string; manageAccounts?: boolean }[] = [
+    { email: DEMO_ADMIN_EMAIL, role: 'manager', name: 'Shop Admin', password: '', manageAccounts: true },
     { email: 'sales@szkc.ph', role: 'sales', name: 'Sales Staff', password: '' },
     { email: 'warehouse@szkc.ph', role: 'warehouse', name: 'Warehouse Staff', password: '' },
   ];
@@ -94,6 +98,9 @@ type ApiOptions = {
   sampleCustomerId?: string;
   readOnly?: boolean;
 };
+
+const publicActivityTypes = ['Product', 'Stock', 'Order', 'Purchase', 'Customer', 'Supplier', 'Service request'];
+const publicActivityVerbs = ['created', 'saved', 'adjusted', 'placed', 'pay', 'fail', 'prepare', 'fulfill', 'cancel', 'approve', 'receive', 'reject', 'opened', 'review', 'repair', 'restock'];
 
 export function createApi({ branch, sessions, staff, staffCredential, verifyStaff, hosted, sampleCustomerId, readOnly }: ApiOptions) {
   const cookieOptions = '; HttpOnly; SameSite=Strict; Path=/api' + (hosted ? '; Secure' : '');
@@ -150,24 +157,101 @@ export function createApi({ branch, sessions, staff, staffCredential, verifyStaf
         const end = params.get('end') ?? today;
         salesSummary([], start, end, today);
         const db = await branch.read();
-        return reply(200, { ...salesSummaryReport(db, start, end, today), ...salesDetail(db, start, end) });
+        const detail = salesDetail(db, start, end);
+        detail.orders = centralSalesOrders(db, detail.orders, end);
+        return reply(200, { ...salesSummaryReport(db, start, end, today), ...detail });
+      }
+      if (pathname === '/api/inventory' || pathname === '/api/activity-log') {
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        if (req.method === 'OPTIONS') {
+          res.writeHead(204, { 'Access-Control-Allow-Methods': 'GET, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type', 'Cache-Control': 'no-store' });
+          return res.end();
+        }
+        if (req.method !== 'GET') {
+          res.setHeader('Allow', 'GET, OPTIONS');
+          return reply(405, { error: 'Use GET for this endpoint.' });
+        }
+        const now = new Date();
+        const today = branchDate(now);
+        if (pathname === '/api/inventory') {
+          const db = await branch.read();
+          const stock = stockSnapshot(db, today);
+          const products = db.products.map(product => ({
+            productId: product.id, model: product.model, name: product.name,
+            onHand: stock.onHand(product.id), reserved: stock.reserved(product.id),
+            available: stock.available(product.id), reorderPoint: stock.reorderPoint(product),
+          }));
+          const inventory = db.products.filter(stock.needsReorder).map(product => ({
+            sku: product.model, item: product.name, organization: 'Appliances Division', department: 'Appliances',
+            stock: stock.available(product.id), reorder: stock.reorderPoint(product),
+            status: stock.available(product.id) <= 0 ? 'Critical' : 'Low stock',
+          }));
+          return reply(200, { branchId: BRANCH, asOf: now.toISOString(), products, inventory });
+        }
+        const params = new URL(req.url!, 'http://localhost').searchParams;
+        const start = params.get('start') ?? HISTORY_START;
+        const end = params.get('end') ?? today;
+        const validDate = (date: string) => /^\d{4}-\d{2}-\d{2}$/.test(date) &&
+          Number.isFinite(Date.parse(date)) && new Date(date).toISOString().slice(0, 10) === date;
+        if (!validDate(start) || !validDate(end) || start > end || end > today) {
+          return reply(400, { error: 'Use valid dates with start on or before end and end no later than today.' });
+        }
+        const rawLimit = params.get('limit') ?? '50';
+        const limit = Number(rawLimit);
+        if (!/^\d{1,3}$/.test(rawLimit) || limit < 1 || limit > 100) {
+          return reply(400, { error: 'Limit must be an integer from 1 to 100.' });
+        }
+        const cursor = params.get('cursor');
+        const db = await branch.read();
+        const entries = db.audit.filter(entry => entry.date >= start && entry.date <= end)
+          .sort((a, b) => (b.timestamp ?? b.date).localeCompare(a.timestamp ?? a.date) || b.id.localeCompare(a.id));
+        const cursorIndex = cursor === null ? -1 : entries.findIndex(entry => entry.id === cursor);
+        if (cursor !== null && cursorIndex === -1) return reply(400, { error: 'Invalid activity cursor for this date range.' });
+        const page = entries.slice(cursorIndex + 1, cursorIndex + 1 + limit);
+        const productIds = new Set(db.products.map(product => product.id));
+        return reply(200, {
+          branchId: BRANCH,
+          entries: page.map(entry => {
+            const entityType = publicActivityTypes.find(type => type === entry.recordType) ?? null;
+            const verb = entry.action.toLowerCase().split(/[:\s]/, 1)[0];
+            const action = publicActivityVerbs.includes(verb) ? verb : 'updated';
+            const entityId = (entityType === 'Product' || entityType === 'Stock') && entry.recordId && productIds.has(entry.recordId) ? entry.recordId : null;
+            return {
+              id: entry.id, date: entry.date, occurredAt: entry.timestamp ?? null,
+              entityType, entityId,
+              summary: entityType ? `${entityType} event: ${action}` : `Activity recorded: ${action}`,
+            };
+          }),
+          nextCursor: cursorIndex + 1 + limit < entries.length ? page.at(-1)!.id : null,
+        });
       }
       const account = (key: string, staff = false) => /^[\w-]{43}$/.test(cookies[key] || '')
         ? sessions.get(digest(cookies[key]), Date.now(), staff) : '';
-      const staffAccount = await account('szkc_staff', true);
-      const customerAccount = await account('szkc_customer');
+      const storedStaffKey = await account('szkc_staff', true);
+      const directAdmin = storedStaffKey.startsWith('local-admin:');
+      const staffKey = directAdmin ? storedStaffKey.slice('local-admin:'.length) : storedStaffKey;
+      const customerKey = await account('szkc_customer');
+      const staffAccount = staffKey.split('|')[0];
+      const customerAccount = customerKey.split('|')[0];
+      const staffDb = staffAccount ? await branch.read() : null;
       const staffUser = staff.find(user => user.email === staffAccount);
-      const staffSession = staffUser ? { role: staffUser.role, name: staffUser.name, accountId: staffUser.email } : null;
-      const getCustomer = (db: Database) => db.customers.find(c => c.id === customerAccount);
+      const staffSession = staffUser && staffDb && sessionKey(staffDb, 'staff', staffAccount) === staffKey
+        ? { role: staffUser.role, name: profile(staffDb, 'staff', staffAccount)?.name ?? staffUser.name,
+          accountId: staffUser.email, manageAccounts: directAdmin && staffUser.manageAccounts || undefined }
+        : null;
+      if (pathname === '/api/accounts' && !staffSession?.manageAccounts) return reply(403, { error: 'Account management requires the main admin.' });
+      if (req.method === 'GET' && pathname === '/api/accounts') return reply(200, accounts(staffDb!, staff));
+      const getCustomer = (db: Database) => db.customers.find(c => c.id === customerAccount && sessionKey(db, 'customer', c.id) === customerKey);
       if (req.method === 'GET' && pathname === '/api/branch-export') {
         if (staffSession?.role !== 'manager') return reply(403, { error: 'Export requires a manager account.' });
         res.setHeader('Content-Disposition', 'attachment; filename="szkc-branch-' + DEMO_DATE + '.json"');
-        return reply(200, { format: 'szkc-branch-demo-v1', branchId: BRANCH, demoDate: DEMO_DATE, historyStart: HISTORY_START, synthetic: true, ...await branch.read() });
+        return reply(200, { format: 'szkc-branch-demo-v1', branchId: BRANCH, demoDate: DEMO_DATE, historyStart: HISTORY_START, synthetic: true, ...staffDb!, accountProfiles: undefined });
       }
       if (req.method === 'GET' && pathname === '/api/workspace') {
         if (!/^[\w-]{43}$/.test(cookies.szkc_browser || '')) cookie('szkc_browser', newToken(), sessionLifetime);
-        const db = await branch.read();
-        const customer = getCustomer(db);
+        const snapshot = staffDb ?? await branch.read();
+        const customer = getCustomer(snapshot);
+        const db = { ...snapshot, accountProfiles: undefined };
         const session = customer ? customerSession(customer) : null;
         const staffView = staffSession && staffSession.role !== 'manager'
           ? { ...db, audit: [], ...(staffSession.role === 'warehouse' ? { customers: db.customers.map(c => ({ ...c, email: '' })), claims: [], installments: [] } : {}) }
@@ -176,7 +260,7 @@ export function createApi({ branch, sessions, staff, staffCredential, verifyStaf
       }
       if (req.method !== 'POST') return reply(404, { error: 'Page not found.' });
       if (req.headers.origin !== (hosted?.origin ?? 'http://' + req.headers.host) || req.headers['content-type'] !== 'application/json') return reply(403, { error: 'The request must come from the store.' });
-      if (readOnly && (pathname === '/api/register' || pathname === '/api/commands')) return reply(403, { error: 'Changes are currently paused. Please try again later.' });
+      if (readOnly && (pathname === '/api/register' || pathname === '/api/commands' || pathname === '/api/accounts')) return reply(403, { error: 'Changes are currently paused. Please try again later.' });
       if (hosted && (pathname === '/api/sign-in' || pathname === '/api/register')) {
         if (Date.now() >= authenticationWindow) {
           authenticationWindow = Date.now() + 60000;
@@ -189,6 +273,13 @@ export function createApi({ branch, sessions, staff, staffCredential, verifyStaf
         authenticationAttempts++;
       }
       const body = await readBody(req);
+      if (pathname === '/api/accounts') {
+        return reply(200, await branch.change(store => {
+          const db = updateAccount(store.db, staff, staffSession!, body);
+          store.setDatabase(db);
+          return accounts(db, staff);
+        }));
+      }
       if (pathname === '/api/sign-out') {
         const key = body.audience === 'staff' ? 'szkc_staff' : 'szkc_customer';
         if (cookies[key]) await sessions.remove(digest(cookies[key]));
@@ -197,15 +288,18 @@ export function createApi({ branch, sessions, staff, staffCredential, verifyStaf
       }
       if (pathname === '/api/sign-in') {
         const email = String(body.email ?? '').trim().toLowerCase();
-        const staffEmail = staff.find(account => account.email === email)?.email;
+        const staffUser = staff.find(account => account.email === email);
+        const staffEmail = staffUser?.email;
         const db = body.audience === 'staff' ? null : await branch.read();
         const customerId = db?.customers.find(account => !account.isGuest && account.email.toLowerCase() === email)?.id;
         const isStaff = body.audience === 'staff' || (body.audience === undefined && !!staffEmail && !customerId);
         const user = isStaff ? staffEmail : customerId;
         await verify(user, body.password, isStaff);
+        const keyForSession = sessionKey(await branch.read(), isStaff ? 'staff' : 'customer', user!);
+        if (!keyForSession) throw new Error('Invalid email or password.');
         const key = isStaff ? 'szkc_staff' : 'szkc_customer';
         if (cookies[key]) await sessions.remove(digest(cookies[key]));
-        cookie(key, await issue(user!, isStaff));
+        cookie(key, await issue(isStaff && staffUser?.manageAccounts ? 'local-admin:' + keyForSession : keyForSession, isStaff));
         return reply(200, { audience: isStaff ? 'staff' : 'customer' });
       }
       if (pathname === '/api/register') {
@@ -239,6 +333,8 @@ export function createApi({ branch, sessions, staff, staffCredential, verifyStaf
         const owner = staffRequest ? staffAccount : customerAccount;
         const fingerprint = digest(JSON.stringify([owner, command]));
         const result = await branch.change(store => {
+          if ((staffRequest && sessionKey(store.db, 'staff', staffAccount) !== staffKey) ||
+              (!staffRequest && customerAccount && !getCustomer(store.db))) throw new Error('Sign in again to continue.');
           const previous = store.getReceipt(browser, body.requestId);
           if (previous) {
             if (previous.command !== fingerprint) throw new Error('This request identifier has already been used.');

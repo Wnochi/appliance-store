@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "storage": "Supabase relational",
+  "orderId": "SO-2026-7319C899",
+  "model": "SZ-AC-001",
+  "totalPHP": 18990,
+  "payment": "Paid",
+  "fulfillment": "Fulfilled",
+  "before": {
+    "onHand": 10,
+    "available": 10
+  },
+  "afterCheckout": {
+    "onHand": 10,
+    "available": 9
+  },
+  "afterFulfillment": {
+    "onHand": 9,
+    "available": 9
+  },
+  "duplicateCheckout": "same order; no extra reservation",
+  "duplicateFulfillment": "rejected; no extra deduction",
+  "suppliers": 5,
+  "products": 20
+}

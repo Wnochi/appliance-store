@@ -1,0 +1,28 @@
+.accounts-toolbar { display: flex; align-items: end; flex-wrap: wrap; gap: 12px; padding: 18px; }
+.accounts-toolbar .search-field { flex: 1 1 240px; min-width: 0; }
+.accounts-toolbar label { flex: 0 1 145px; display: grid; gap: 6px; }
+.accounts-toolbar select { width: 100%; }
+.accounts-message { padding: 16px 18px; }
+.accounts-panel .table-wrap { overflow-x: auto; }
+.account-row-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.account-sort { display: inline-flex; align-items: center; gap: 6px; padding-block: 4px; color: inherit; font: inherit; white-space: nowrap; }
+.account-sort:hover { color: var(--primary); }
+.account-sort span { color: var(--primary); }
+.account-form, .account-field, .account-confirmation { display: grid; gap: 12px; }
+.account-field { gap: 6px; }
+.account-field input { width: 100%; }
+.account-field input[readonly] { background: #f4f0eb; color: #625a51; }
+.account-field input[aria-invalid="true"] { border-color: #9c233b; }
+.account-field-error { color: #9c233b; font-size: 13px; }
+.account-inactive { background: #eeeae6; color: #564f49; }
+.button.account-danger-outline { color: #9c233b; border: 1px solid #b7475b; }
+.button.account-danger-outline:hover:not(:disabled) { background: #fff1f2; }
+.button.account-danger { background: #9c233b; border-color: #9c233b; color: white; }
+.button.account-danger:hover:not(:disabled) { background: #7d192e; border-color: #7d192e; }
+.accounts-panel :is(.button, .account-sort, .table-wrap):focus-visible,
+:is(.account-form, .account-confirmation) .button:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .accounts-toolbar .search-field { flex-basis: 100%; }
+  .accounts-toolbar label { flex: 1 1 120px; }
+  .account-row-actions { flex-wrap: nowrap; }
+}

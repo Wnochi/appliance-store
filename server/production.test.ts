@@ -9,10 +9,15 @@ import { applianceServer } from './production.ts';
 import { writePaused } from './write-policy.ts';
 import { hostedApiOptions } from './http-api.ts';
 
-test('hosted staff passwords accept long readable passwords and reject short defaults', () => {
-  const env = { SZKC_PUBLIC_ORIGIN: 'https://appliance.example.test', SZKC_MANAGER_PASSWORD: 'Admin123!ExampleOnly-4826', SZKC_SALES_PASSWORD: 'isolated-sales-password', SZKC_WAREHOUSE_PASSWORD: 'isolated-warehouse-password' };
+test('hosted staff enforce their role password lengths and block demo defaults', () => {
+  const env = { SZKC_PUBLIC_ORIGIN: 'https://appliance.example.test', SZKC_MANAGER_PASSWORD: 'Test1234!', SZKC_SALES_PASSWORD: 'isolated-sales-password', SZKC_WAREHOUSE_PASSWORD: 'isolated-warehouse-password' };
   assert.equal(hostedApiOptions(env).passwords[0], env.SZKC_MANAGER_PASSWORD);
+  assert.equal(hostedApiOptions({ ...env, SZKC_MANAGER_PASSWORD: 'Test1234!' }).passwords[0], 'Test1234!');
+  assert.equal(hostedApiOptions({ ...env, SZKC_MANAGER_PASSWORD: '123456' }).passwords[0], '123456');
+  assert.throws(() => hostedApiOptions({ ...env, SZKC_MANAGER_PASSWORD: '12345' }));
+  assert.throws(() => hostedApiOptions({ ...env, SZKC_MANAGER_PASSWORD: '123456789012345678901' }));
   assert.throws(() => hostedApiOptions({ ...env, SZKC_MANAGER_PASSWORD: 'admin123!' }));
+  assert.throws(() => hostedApiOptions({ ...env, SZKC_SALES_PASSWORD: '9p@ssword' }));
 });
 
 test('write pause follows each request setting, including changes in a reused isolate', () => {
@@ -111,9 +116,9 @@ test('hosted preview gates access and supports a complete order with secure sess
     }
     const manager = client();
     const visitor = client();
-    const login = { audience: 'staff', email: 'admin@gmail.com', password: passwords[0] };
+    const login = { audience: 'staff', email: 'appliance@szkc.test', password: passwords[0] };
     await manager('sign-in', login, 403, 'https://elsewhere.example.test');
-    await manager('sign-in', { ...login, password: 'admin123!' }, 400);
+    await manager('sign-in', { ...login, password: 'Test1234!' }, 400);
     assert.equal((await manager('workspace')).demoStaffAvailable, false);
     await manager('sign-in', login);
     const initial: Database = (await manager('workspace')).staff;

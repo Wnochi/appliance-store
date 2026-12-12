@@ -1,0 +1,621 @@
+{
+  "products": [
+    {
+      "id": "DEMO-SZ-AC-001",
+      "cost": 14500,
+      "name": "Split-Type Air Conditioner 1 HP",
+      "brand": "Breeza",
+      "model": "SZ-AC-001",
+      "photo": {
+        "alt": "Representative photo: HYUNDAI - Air conditioner mini split (model BMS-12HD)",
+        "src": "/products/demo/ac.jpg",
+        "author": "AbchyZa22",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_-_Air_conditioner_mini_split_(model_BMS-12HD).jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 18990,
+      "specs": {
+        "demo": true,
+        "capacity": "1 HP"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "1 HP",
+      "category": "Air Conditioners",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-AC",
+      "description": "Fictional Breeza demo appliance (1 HP). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-AC-002",
+      "cost": 19200,
+      "name": "Split-Type Air Conditioner 1.5 HP",
+      "brand": "Breeza",
+      "model": "SZ-AC-002",
+      "photo": {
+        "alt": "Representative photo: HYUNDAI - Air conditioner mini split (model BMS-12HD)",
+        "src": "/products/demo/ac.jpg",
+        "author": "AbchyZa22",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_-_Air_conditioner_mini_split_(model_BMS-12HD).jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 24990,
+      "specs": {
+        "demo": true,
+        "capacity": "1.5 HP"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "1.5 HP",
+      "category": "Air Conditioners",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-AC",
+      "description": "Fictional Breeza demo appliance (1.5 HP). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-AC-003",
+      "cost": 25800,
+      "name": "Split-Type Air Conditioner 2 HP",
+      "brand": "Breeza",
+      "model": "SZ-AC-003",
+      "photo": {
+        "alt": "Representative photo: HYUNDAI - Air conditioner mini split (model BMS-12HD)",
+        "src": "/products/demo/ac.jpg",
+        "author": "AbchyZa22",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_-_Air_conditioner_mini_split_(model_BMS-12HD).jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 32990,
+      "specs": {
+        "demo": true,
+        "capacity": "2 HP"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "2 HP",
+      "category": "Air Conditioners",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-AC",
+      "description": "Fictional Breeza demo appliance (2 HP). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-AC-004",
+      "cost": 31500,
+      "name": "Split-Type Air Conditioner 2.5 HP",
+      "brand": "Breeza",
+      "model": "SZ-AC-004",
+      "photo": {
+        "alt": "Representative photo: HYUNDAI - Air conditioner mini split (model BMS-12HD)",
+        "src": "/products/demo/ac.jpg",
+        "author": "AbchyZa22",
+        "source": "https://commons.wikimedia.org/wiki/File:HYUNDAI_-_Air_conditioner_mini_split_(model_BMS-12HD).jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 39990,
+      "specs": {
+        "demo": true,
+        "capacity": "2.5 HP"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "2.5 HP",
+      "category": "Air Conditioners",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-AC",
+      "description": "Fictional Breeza demo appliance (2.5 HP). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-REF-001",
+      "cost": 17600,
+      "name": "Three-Door Refrigerator 250 L",
+      "brand": "Frostvale",
+      "model": "SZ-REF-001",
+      "photo": {
+        "alt": "Representative photo: Panasonic HOME REFRIGERATOR NR-C320WP-N",
+        "src": "/products/demo/ref.jpg",
+        "author": "Dinkun Chen",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_HOME_REFRIGERATOR_NR-C320WP-N.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 22990,
+      "specs": {
+        "demo": true,
+        "capacity": "250 L"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "250 L",
+      "category": "Refrigerators",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-REF",
+      "description": "Fictional Frostvale demo appliance (250 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-REF-002",
+      "cost": 21500,
+      "name": "Three-Door Refrigerator 300 L",
+      "brand": "Frostvale",
+      "model": "SZ-REF-002",
+      "photo": {
+        "alt": "Representative photo: Panasonic HOME REFRIGERATOR NR-C320WP-N",
+        "src": "/products/demo/ref.jpg",
+        "author": "Dinkun Chen",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_HOME_REFRIGERATOR_NR-C320WP-N.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 27990,
+      "specs": {
+        "demo": true,
+        "capacity": "300 L"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "300 L",
+      "category": "Refrigerators",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-REF",
+      "description": "Fictional Frostvale demo appliance (300 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-REF-003",
+      "cost": 25400,
+      "name": "Three-Door Refrigerator 350 L",
+      "brand": "Frostvale",
+      "model": "SZ-REF-003",
+      "photo": {
+        "alt": "Representative photo: Panasonic HOME REFRIGERATOR NR-C320WP-N",
+        "src": "/products/demo/ref.jpg",
+        "author": "Dinkun Chen",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_HOME_REFRIGERATOR_NR-C320WP-N.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 32990,
+      "specs": {
+        "demo": true,
+        "capacity": "350 L"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "350 L",
+      "category": "Refrigerators",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-REF",
+      "description": "Fictional Frostvale demo appliance (350 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-REF-004",
+      "cost": 29600,
+      "name": "Three-Door Refrigerator 400 L",
+      "brand": "Frostvale",
+      "model": "SZ-REF-004",
+      "photo": {
+        "alt": "Representative photo: Panasonic HOME REFRIGERATOR NR-C320WP-N",
+        "src": "/products/demo/ref.jpg",
+        "author": "Dinkun Chen",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_HOME_REFRIGERATOR_NR-C320WP-N.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 37990,
+      "specs": {
+        "demo": true,
+        "capacity": "400 L"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "400 L",
+      "category": "Refrigerators",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-REF",
+      "description": "Fictional Frostvale demo appliance (400 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-WM-001",
+      "cost": 15200,
+      "name": "Front-Load Washer 6 kg",
+      "brand": "Washora",
+      "model": "SZ-WM-001",
+      "photo": {
+        "alt": "Representative photo: Panasonic front-load washing machine",
+        "src": "/products/demo/wm.jpg",
+        "author": "Tokyo538",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_front-load_washing_machine.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 19990,
+      "specs": {
+        "demo": true,
+        "capacity": "6 kg"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "6 kg",
+      "category": "Washing Machines",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-WM",
+      "description": "Fictional Washora demo appliance (6 kg). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-WM-002",
+      "cost": 18400,
+      "name": "Front-Load Washer 7 kg",
+      "brand": "Washora",
+      "model": "SZ-WM-002",
+      "photo": {
+        "alt": "Representative photo: Panasonic front-load washing machine",
+        "src": "/products/demo/wm.jpg",
+        "author": "Tokyo538",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_front-load_washing_machine.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 23990,
+      "specs": {
+        "demo": true,
+        "capacity": "7 kg"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "7 kg",
+      "category": "Washing Machines",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-WM",
+      "description": "Fictional Washora demo appliance (7 kg). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-WM-003",
+      "cost": 22400,
+      "name": "Front-Load Washer 8 kg",
+      "brand": "Washora",
+      "model": "SZ-WM-003",
+      "photo": {
+        "alt": "Representative photo: Panasonic front-load washing machine",
+        "src": "/products/demo/wm.jpg",
+        "author": "Tokyo538",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_front-load_washing_machine.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 28990,
+      "specs": {
+        "demo": true,
+        "capacity": "8 kg"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "8 kg",
+      "category": "Washing Machines",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-WM",
+      "description": "Fictional Washora demo appliance (8 kg). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-WM-004",
+      "cost": 28000,
+      "name": "Front-Load Washer 10 kg",
+      "brand": "Washora",
+      "model": "SZ-WM-004",
+      "photo": {
+        "alt": "Representative photo: Panasonic front-load washing machine",
+        "src": "/products/demo/wm.jpg",
+        "author": "Tokyo538",
+        "source": "https://commons.wikimedia.org/wiki/File:Panasonic_front-load_washing_machine.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "representative": true
+      },
+      "price": 35990,
+      "specs": {
+        "demo": true,
+        "capacity": "10 kg"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "10 kg",
+      "category": "Washing Machines",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-WM",
+      "description": "Fictional Washora demo appliance (10 kg). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-TV-001",
+      "cost": 6400,
+      "name": "LED Television 32 inch",
+      "brand": "Lumora",
+      "model": "SZ-TV-001",
+      "photo": {
+        "alt": "Representative photo: Techwood flat screen television from 2010",
+        "src": "/products/demo/tv.jpg",
+        "author": "Percivalor",
+        "source": "https://commons.wikimedia.org/wiki/File:Techwood_flat_screen_television_from_2010.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 8990,
+      "specs": {
+        "demo": true,
+        "capacity": "32 inch"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "32 inch",
+      "category": "Televisions",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-TV",
+      "description": "Fictional Lumora demo appliance (32 inch). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-TV-002",
+      "cost": 10900,
+      "name": "LED Television 43 inch",
+      "brand": "Lumora",
+      "model": "SZ-TV-002",
+      "photo": {
+        "alt": "Representative photo: Techwood flat screen television from 2010",
+        "src": "/products/demo/tv.jpg",
+        "author": "Percivalor",
+        "source": "https://commons.wikimedia.org/wiki/File:Techwood_flat_screen_television_from_2010.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 14990,
+      "specs": {
+        "demo": true,
+        "capacity": "43 inch"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "43 inch",
+      "category": "Televisions",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-TV",
+      "description": "Fictional Lumora demo appliance (43 inch). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-TV-003",
+      "cost": 16500,
+      "name": "LED Television 50 inch",
+      "brand": "Lumora",
+      "model": "SZ-TV-003",
+      "photo": {
+        "alt": "Representative photo: Techwood flat screen television from 2010",
+        "src": "/products/demo/tv.jpg",
+        "author": "Percivalor",
+        "source": "https://commons.wikimedia.org/wiki/File:Techwood_flat_screen_television_from_2010.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 21990,
+      "specs": {
+        "demo": true,
+        "capacity": "50 inch"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "50 inch",
+      "category": "Televisions",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-TV",
+      "description": "Fictional Lumora demo appliance (50 inch). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-TV-004",
+      "cost": 21200,
+      "name": "LED Television 55 inch",
+      "brand": "Lumora",
+      "model": "SZ-TV-004",
+      "photo": {
+        "alt": "Representative photo: Techwood flat screen television from 2010",
+        "src": "/products/demo/tv.jpg",
+        "author": "Percivalor",
+        "source": "https://commons.wikimedia.org/wiki/File:Techwood_flat_screen_television_from_2010.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 27990,
+      "specs": {
+        "demo": true,
+        "capacity": "55 inch"
+      },
+      "active": true,
+      "reorder": 2,
+      "capacity": "55 inch",
+      "category": "Televisions",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-TV",
+      "description": "Fictional Lumora demo appliance (55 inch). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-SA-001",
+      "cost": 1650,
+      "name": "Digital Rice Cooker",
+      "brand": "Hearthly",
+      "model": "SZ-SA-001",
+      "photo": {
+        "alt": "Representative photo: Rijstkoker",
+        "src": "/products/demo/rice.jpg",
+        "author": "JAGO",
+        "source": "https://commons.wikimedia.org/wiki/File:Rijstkoker.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "representative": true
+      },
+      "price": 2490,
+      "specs": {
+        "demo": true,
+        "capacity": "1.8 L"
+      },
+      "active": true,
+      "reorder": 5,
+      "capacity": "1.8 L",
+      "category": "Small Appliances",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-SA",
+      "description": "Fictional Hearthly demo appliance (1.8 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-SA-002",
+      "cost": 3500,
+      "name": "Countertop Microwave",
+      "brand": "Hearthly",
+      "model": "SZ-SA-002",
+      "photo": {
+        "alt": "Representative photo: Microwave oven",
+        "src": "/products/demo/micro.jpg",
+        "author": "Apoltix",
+        "source": "https://commons.wikimedia.org/wiki/File:Microwave_oven.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "representative": true
+      },
+      "price": 4990,
+      "specs": {
+        "demo": true,
+        "capacity": "20 L"
+      },
+      "active": true,
+      "reorder": 3,
+      "capacity": "20 L",
+      "category": "Small Appliances",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-SA",
+      "description": "Fictional Hearthly demo appliance (20 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-SA-003",
+      "cost": 580,
+      "name": "Electric Kettle",
+      "brand": "Hearthly",
+      "model": "SZ-SA-003",
+      "photo": {
+        "alt": "Representative photo: Electric-kettle",
+        "src": "/products/demo/kettle.jpg",
+        "author": "Baruzza",
+        "source": "https://commons.wikimedia.org/wiki/File:Electric-kettle.jpg",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "representative": true
+      },
+      "price": 990,
+      "specs": {
+        "demo": true,
+        "capacity": "1.7 L"
+      },
+      "active": true,
+      "reorder": 5,
+      "capacity": "1.7 L",
+      "category": "Small Appliances",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-SA",
+      "description": "Fictional Hearthly demo appliance (1.7 L). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    },
+    {
+      "id": "DEMO-SZ-SA-004",
+      "cost": 2050,
+      "name": "Portable Induction Cooker",
+      "brand": "Hearthly",
+      "model": "SZ-SA-004",
+      "photo": {
+        "alt": "Representative photo: Induction cooker",
+        "src": "/products/demo/induction.jpg",
+        "author": "Mk2010",
+        "source": "https://commons.wikimedia.org/wiki/File:Induction_cooker.JPG",
+        "changes": "Wikimedia scaled image; no other edits.",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "representative": true
+      },
+      "price": 2990,
+      "specs": {
+        "demo": true,
+        "capacity": "2000 W"
+      },
+      "active": true,
+      "reorder": 4,
+      "capacity": "2000 W",
+      "category": "Small Appliances",
+      "warranty": 12,
+      "supplierId": "DEMO-SUP-SA",
+      "description": "Fictional Hearthly demo appliance (2000 W). Model, specifications, prices and supplier are sample data. The real photo represents the appliance type and does not depict this fictional model."
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "DEMO-SUP-AC",
+      "name": "Amihan Cooling Supply (Demo)",
+      "email": "ac@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-REF",
+      "name": "Hiraya Cold Storage Supply (Demo)",
+      "email": "ref@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-WM",
+      "name": "Linaw Laundry Equipment (Demo)",
+      "email": "wm@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-TV",
+      "name": "Sinag Home Entertainment (Demo)",
+      "email": "tv@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    },
+    {
+      "id": "DEMO-SUP-SA",
+      "name": "Ginhawa Kitchen Supply (Demo)",
+      "email": "sa@supplier.example.test",
+      "phone": "",
+      "leadDays": 5
+    }
+  ]
+}

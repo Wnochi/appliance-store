@@ -13,6 +13,24 @@ function orderStatus(order: Order) {
   return 'Pending';
 }
 
+export function centralSalesOrders(db: Database, sampleRows: ReturnType<typeof salesDetail>['orders'], end: string) {
+  const names = new Map(db.customers
+    .filter(customer => !sampleCustomerId.test(customer.id))
+    .map(customer => [customer.id, customer.name]));
+  const recentOrders = db.orders.filter(order =>
+    order.date <= end && !sampleOrderId.test(order.id) && names.has(order.customerId))
+    .map(order => ({
+      id: order.id,
+      customer: names.get(order.customerId)!,
+      date: order.date,
+      amount: total(order),
+      status: orderStatus(order),
+    }));
+  return [...recentOrders, ...sampleRows]
+    .sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id))
+    .slice(0, 200);
+}
+
 export function salesDetail(db: Database, start: string, end: string) {
   const mailboxCounts = new Map<string, number>();
   const customersById = new Map(db.customers.filter(customer => sampleCustomerId.test(customer.id))

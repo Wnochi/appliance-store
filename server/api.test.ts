@@ -55,6 +55,7 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     assert.equal(publicData.staff, null);
     assert.equal(publicData.storefront.customers.length, 0);
     assert.equal(publicData.storefront.orders.length, 0);
+    await customer('accounts', undefined, 403);
     await customer('branch-export', undefined, 403);
     const publicSummary = await customer('sales-summary');
     assert.equal(publicSummary.end, '2026-12-08');
@@ -75,9 +76,9 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     await customer('sales-summary?start=2025-02-30', undefined, 400);
     await customer('sales-summary?start=2026-01-01&end=2025-01-01', undefined, 400);
     await manager('workspace');
-    await manager('sign-in', { email: 'admin@gmail.com', password: 'incorrect' }, 400);
-    await customer('register', { firstName: 'Test', lastName: 'Shopper', email: ' ADMIN@gmail.com ', password: 'Customer123!' }, 400);
-    assert.equal((await manager('sign-in', { email: 'admin@gmail.com', password: 'admin123!' })).audience, 'staff');
+    await manager('sign-in', { email: 'appliance@szkc.test', password: 'incorrect' }, 400);
+    await customer('register', { firstName: 'Test', lastName: 'Shopper', email: ' APPLIANCE@szkc.test ', password: 'Customer123!' }, 400);
+    assert.equal((await manager('sign-in', { email: 'appliance@szkc.test', password: 'Test1234!' })).audience, 'staff');
     await warehouse('workspace');
     await warehouse('sign-in', { audience: 'staff', email: 'warehouse@szkc.ph', password: 'WarehouseDemo123!' });
     await warehouse('branch-export', undefined, 403);
@@ -103,6 +104,7 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     const product = initial.products.find(p => p.active && available(initial, p.id) >= 2);
     assert(product);
     await customer('register', { firstName: 'Test', lastName: 'Customer', email: 'customer@example.test', password: 'Test12345!' });
+    assert.deepEqual(await customer('sales-summary'), publicSummary);
     await customer('sign-out', { audience: 'customer' });
     await customer('sign-in', { audience: 'customer', email: 'customer@example.test', password: 'incorrect' }, 400);
     assert.equal((await customer('sign-in', { email: 'customer@example.test', password: 'Test12345!' })).audience, 'customer');
@@ -118,6 +120,18 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     assert.equal(onHand(afterOrder, product.id), onHand(initial, product.id));
     assert.equal(afterOrder.orders.at(-1)?.payment, 'Pending');
     assert.equal(afterOrder.orders.at(-1)?.date, '2026-12-08');
+    const publicAfterOrder = await customer('sales-summary');
+    const sampleDetail = salesDetail(afterOrder, HISTORY_START, '2026-12-08');
+    assert.deepEqual({ ...publicAfterOrder, orders: sampleDetail.orders }, {
+      ...salesSummaryReport(afterOrder, HISTORY_START, '2026-12-08', '2026-12-08'),
+      ...sampleDetail,
+    });
+    const orderRow = publicAfterOrder.orders.find((row: { id: string }) => row.id === orderId);
+    assert.deepEqual(orderRow, {
+      id: orderId, customer: 'Test Customer', date: '2026-12-08',
+      amount: total(afterOrder.orders.at(-1)!), status: 'Pending',
+    });
+    assert(publicAfterOrder.orders.length <= 200);
     const demoDaySummary = 'sales-summary?start=2026-12-08&end=2026-12-08';
     assert.equal((await customer(demoDaySummary)).completedOrders, 0);
     await otherCustomer('workspace');
@@ -160,6 +174,50 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     assert.equal((await customer('workspace')).storefront.orders[0].payment, 'Refunded');
 
     const exportData = await manager('branch-export');
+    const report = (path: string, method = 'GET') =>
+      fetch(origin + '/api/' + path, { method, headers: { Origin: 'https://central.example.test' } });
+    for (const path of ['inventory', 'activity-log']) {
+      const preflight = await report(path, 'OPTIONS');
+      assert.equal(preflight.status, 204);
+      assert.equal(preflight.headers.get('Access-Control-Allow-Origin'), '*');
+      assert.equal((await report(path, 'POST')).status, 405);
+    }
+    const inventoryResponse = await report('inventory');
+    assert.equal(inventoryResponse.status, 200);
+    assert.equal(inventoryResponse.headers.get('Access-Control-Allow-Origin'), '*');
+    const inventory = await inventoryResponse.json();
+    assert.deepEqual(Object.keys(inventory).sort(), ['asOf', 'branchId', 'inventory', 'products']);
+    const stockRow = inventory.products[0];
+    assert.equal(stockRow.available, stockRow.onHand - stockRow.reserved);
+    assert(!('cost' in stockRow));
+    const expectedAlerts = (exportData as Database).products.filter(product => {
+      const row = inventory.products.find((item: { productId: string }) => item.productId === product.id);
+      return product.active && row.available <= row.reorderPoint;
+    }).map(product => {
+      const row = inventory.products.find((item: { productId: string }) => item.productId === product.id);
+      return { sku: product.model, item: product.name, organization: 'Appliances Division', department: 'Appliances', stock: row.available, reorder: row.reorderPoint, status: row.available <= 0 ? 'Critical' : 'Low stock' };
+    });
+    assert.deepEqual(inventory.inventory, expectedAlerts);
+
+    const firstResponse = await report('activity-log?start=2026-12-08&end=2026-12-08&limit=1');
+    assert.equal(firstResponse.status, 200);
+    assert.equal(firstResponse.headers.get('Access-Control-Allow-Origin'), '*');
+    const first = await firstResponse.json();
+    assert.deepEqual(Object.keys(first).sort(), ['branchId', 'entries', 'nextCursor']);
+    assert.equal(first.entries.length, 1);
+    assert.equal(first.entries[0].date, '2026-12-08');
+    assert.deepEqual(Object.keys(first.entries[0]).sort(), ['date', 'entityId', 'entityType', 'id', 'occurredAt', 'summary']);
+    assert(first.nextCursor);
+    const next = await (await report('activity-log?start=2026-12-08&end=2026-12-08&limit=1&cursor=' + encodeURIComponent(first.nextCursor))).json();
+    assert(next.entries[0]?.id);
+    assert.notEqual(next.entries[0].id, first.entries[0].id);
+    const activity = await (await report('activity-log?limit=100')).json();
+    const orderEvents = activity.entries.filter((entry: { entityType: string }) => entry.entityType === 'Order');
+    assert(orderEvents.length > 0);
+    assert(orderEvents.every((entry: { entityId: string | null; summary: string }) =>
+      entry.entityId === null && /^Order event: [a-z]+$/.test(entry.summary)));
+    assert.equal((await report('activity-log?start=2026-02-30')).status, 400);
+    assert.equal((await report('activity-log?limit=101')).status, 400);
     assert.equal(exportData.branchId, 'SZKC-APPLIANCE');
     validateDatabase(exportData);
     const historical = monthlySales(exportData, '2023-11-01', '2026-10-31');
@@ -178,6 +236,30 @@ test('local checkout, stock, staff permissions, service, history, and central ha
     const afterDeniedCheckout: Database = (await manager('workspace')).staff;
     assert.equal(afterDeniedCheckout.orders.length, exportData.orders.length);
     assert.equal(afterDeniedCheckout.customers.length, exportData.customers.length);
+    const admin = manager;
+    await warehouse('accounts', { action: 'status' }, 403);
+    const listed = await admin('accounts');
+    assert.equal(listed.some((row: { email: string }) => row.email === 'appliance@szkc.test'), false);
+    for (const target of [
+      { browser: customer, kind: 'customer', email: 'customer@example.test', password: 'Test12345!', key: 'customerSession' },
+      { browser: warehouse, kind: 'staff', email: 'warehouse@szkc.ph', password: 'WarehouseDemo123!', key: 'staffSession' },
+    ]) {
+      const row = listed.find((account: { email: string }) => account.email === target.email);
+      assert.ok(row);
+      const item = { kind: target.kind, id: row.id };
+      const edited = await admin('accounts', { ...item, action: 'edit', name: 'Updated Name', phone: '09171234567',
+        address: 'New Address', contactEmail: 'contact@example.test', email: 'changed@example.test' });
+      assert.ok(edited.some((entry: typeof row) => entry.email === target.email && entry.name === 'Updated Name'));
+      const login = { audience: target.kind, email: target.email, password: target.password };
+      await target.browser('sign-in', login);
+      await admin('accounts', { ...item, action: 'status', active: false });
+      assert.equal((await target.browser('workspace'))[target.key], null);
+      await target.browser('sign-in', login, 400);
+      await admin('accounts', { ...item, action: 'status', active: true });
+      assert.equal((await target.browser('workspace'))[target.key], null);
+      await target.browser('sign-in', login);
+      assert.equal((await target.browser('workspace'))[target.key].name, 'Updated Name');
+    }
   } finally {
     await new Promise<void>(resolve => server.close(() => resolve()));
   }
